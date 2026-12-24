@@ -1,0 +1,72 @@
+{
+ "machine": "x86_64",
+ "python": "3.12.3",
+ "cpus": 4,
+ "affinity": 1,
+ "opencv": true,
+ "fixtures": {
+  "start": {
+   "thumbnail_ms": 9.9,
+   "rectangles_ms": 47.7,
+   "ocr_ms": 2074.5,
+   "elements_ms": 44.5,
+   "total_ms": 2176.6,
+   "lines": 22,
+   "elements": 26,
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  "blocked": {
+   "thumbnail_ms": 9.0,
+   "rectangles_ms": 40.4,
+   "ocr_ms": 3121.7,
+   "elements_ms": 60.5,
+   "total_ms": 3231.6,
+   "lines": 36,
+   "elements": 45,
+   "size": [
+    1920,
+    1080
+   ]
+  },
+  "success": {
+   "thumbnail_ms": 12.0,
+   "rectangles_ms": 52.1,
+   "ocr_ms": 2001.6,
+   "elements_ms": 39.9,
+   "total_ms": 2105.6,
+   "lines": 19,
+   "elements": 23,
+   "size": [
+    1920,
+    1080
+   ]
+  }
+ },
+ "live": {
+  "thumbnail_ms": 4.1,
+  "rectangles_ms": 16.1,
+  "ocr_ms": 287.7,
+  "elements_ms": 18.2,
+  "total_ms": 326.1,
+  "lines": 0,
+  "elements": 0,
+  "capture_ms": 9.1,
+  "size": [
+   1280,
+   800
+  ],
+  "session": {
+   "type": "x11",
+   "display": ":97",
+   "wayland_display": null,
+   "desktop": null,
+   "compositor": null,
+   "xwayland": false
+  }
+ },
+ "peak_rss_mib": 186.6,
+ "peak_rss_children_mib": 186.6
+}

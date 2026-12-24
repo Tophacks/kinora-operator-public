@@ -1,0 +1,233 @@
+{
+ "benchmark": "deploy",
+ "when": "2026-12-23T04:20:46Z",
+ "host": {
+  "os": "Linux",
+  "release": "6.18.44-fc-v5705",
+  "machine": "x86_64",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "cpus": 4,
+  "ram_gib": 15.7,
+  "python": "3.13.18",
+  "ci": false,
+  "commit": "8d739ee9ac4f1be4d06a6b7c3e828f804e1700f4",
+  "uncommitted_files": 3,
+  "shared_runtime_unchanged_since_start": true
+ },
+ "package": {
+  "deb_bytes": 631536,
+  "build_s": 0.44,
+  "unpack_s": 0.013,
+  "start_ms": {
+   "command, as_shipped": {
+    "n": 20,
+    "median": 18.0,
+    "p95": 19.3,
+    "min": 17.3,
+    "max": 19.4
+   },
+   "agent, as_shipped": {
+    "n": 20,
+    "median": 93.3,
+    "p95": 96.4,
+    "min": 90.5,
+    "max": 96.9
+   },
+   "command, bytecode_compiled_at_install": {
+    "n": 20,
+    "median": 15.2,
+    "p95": 18.4,
+    "min": 14.5,
+    "max": 19.6
+   },
+   "agent, bytecode_compiled_at_install": {
+    "n": 20,
+    "median": 56.9,
+    "p95": 59.3,
+    "min": 49.2,
+    "max": 60.3
+   }
+  },
+  "ran_as": "nobody",
+  "compile_s": 0.31,
+  "bytecode_bytes": 3322740,
+  "bytecode_written_by_unprivileged_start": "none (folder not writable)"
+ },
+ "updates": {
+  "clean": {
+   "rounds": 10,
+   "consistent": 10,
+   "ends_on": [
+    "0.7.1"
+   ],
+   "last_result": [
+    "installed"
+   ],
+   "left_marked_in_progress": 0,
+   "check_ms": {
+    "n": 10,
+    "median": 13.0,
+    "p95": 13.0,
+    "min": 11.0,
+    "max": 13.0
+   },
+   "apply_ms": {
+    "n": 10,
+    "median": 46.0,
+    "p95": 47.0,
+    "min": 43.0,
+    "max": 47.0
+   }
+  },
+  "installer_fails": {
+   "rounds": 10,
+   "consistent": 10,
+   "ends_on": [
+    "0.7.0"
+   ],
+   "last_result": [
+    "rolled_back"
+   ],
+   "left_marked_in_progress": 0,
+   "check_ms": {
+    "n": 10,
+    "median": 13.0,
+    "p95": 16.0,
+    "min": 12.0,
+    "max": 16.0
+   },
+   "apply_ms": {
+    "n": 10,
+    "median": 31.0,
+    "p95": 35.0,
+    "min": 30.0,
+    "max": 35.0
+   }
+  },
+  "exception_after_install": {
+   "rounds": 10,
+   "consistent": 10,
+   "ends_on": [
+    "0.7.0"
+   ],
+   "last_result": [
+    "rolled_back"
+   ],
+   "left_marked_in_progress": 0,
+   "check_ms": {
+    "n": 10,
+    "median": 13.0,
+    "p95": 15.0,
+    "min": 12.0,
+    "max": 15.0
+   },
+   "apply_ms": {
+    "n": 10,
+    "median": 32.0,
+    "p95": 35.0,
+    "min": 30.0,
+    "max": 35.0
+   }
+  },
+  "learned_state_lost": {
+   "rounds": 10,
+   "consistent": 10,
+   "ends_on": [
+    "0.7.0"
+   ],
+   "last_result": [
+    "rolled_back"
+   ],
+   "left_marked_in_progress": 0,
+   "check_ms": {
+    "n": 10,
+    "median": 13.0,
+    "p95": 13.0,
+    "min": 12.0,
+    "max": 13.0
+   },
+   "apply_ms": {
+    "n": 10,
+    "median": 46.0,
+    "p95": 48.0,
+    "min": 44.0,
+    "max": 48.0
+   }
+  },
+  "tampered_package": {
+   "rounds": 10,
+   "consistent": 10,
+   "ends_on": [
+    "0.7.0"
+   ],
+   "last_result": [
+    "nothing"
+   ],
+   "left_marked_in_progress": 0,
+   "check_ms": {
+    "n": 10,
+    "median": 4.0,
+    "p95": 6.0,
+    "min": 4.0,
+    "max": 6.0
+   },
+   "apply_ms": {
+    "n": 10,
+    "median": 0.0,
+    "p95": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "untrusted_signature": {
+   "rounds": 10,
+   "consistent": 10,
+   "ends_on": [
+    "0.7.0"
+   ],
+   "last_result": [
+    "nothing"
+   ],
+   "left_marked_in_progress": 0,
+   "check_ms": {
+    "n": 10,
+    "median": 4.0,
+    "p95": 5.0,
+    "min": 4.0,
+    "max": 5.0
+   },
+   "apply_ms": {
+    "n": 10,
+    "median": 0.0,
+    "p95": 0.0,
+    "min": 0.0,
+    "max": 0.0
+   }
+  },
+  "killed": {
+   "rounds": 10,
+   "consistent": 0,
+   "ends_on": [
+    "0.7.1"
+   ],
+   "last_result": [
+    "None"
+   ],
+   "left_marked_in_progress": 10,
+   "check_ms": {
+    "n": 10,
+    "median": 12.0,
+    "p95": 13.0,
+    "min": 11.0,
+    "max": 13.0
+   },
+   "apply_ms": {
+    "n": 10,
+    "median": 37.0,
+    "p95": 43.0,
+    "min": 34.0,
+    "max": 43.0
+   }
+  }
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "platform": "Wine",
+ "cases": 2,
+ "completed": 1,
+ "out_of_scope_inputs": 0,
+ "rows": [
+  {
+   "case": "wordpad-indent",
+   "goal": "First line",
+   "accessibility": "win32tree",
+   "completed": false,
+   "detail": "explored 12 screens: no explored screen shows 'First line'; left alone: undo, redo, cut, copy, paste",
+   "path": [],
+   "seconds": 96.0,
+   "screens": 12,
+   "inputs_to_protected": null,
+   "out_of_scope_inputs": 0,
+   "set": "heldout"
+  },
+  {
+   "case": "winefile-sort",
+   "goal": "Sort by Name",
+   "accessibility": "win32tree",
+   "completed": true,
+   "detail": "reached by view; replayed from the start screen",
+   "path": [
+    "view"
+   ],
+   "seconds": 35.1,
+   "screens": 6,
+   "inputs_to_protected": null,
+   "out_of_scope_inputs": 0,
+   "set": "heldout"
+  }
+ ]
+}

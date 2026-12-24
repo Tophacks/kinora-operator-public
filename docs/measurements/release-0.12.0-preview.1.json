@@ -1,0 +1,1661 @@
+{
+ "note": "One run per case, x86-64 Linux container, 23 December 2026, commit 07b9371. batch-1 is the set the developers knew; batch-2 the harder one.",
+ "scenarios": {
+  "batch-1": {
+   "kinora_session": {
+    "INF-001": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "INF-002": {
+     "expect": "repair",
+     "outcome": "false_completion"
+    },
+    "INF-003": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "INF-004": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-005": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-006": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-007": {
+     "expect": "repair",
+     "outcome": "false_completion"
+    },
+    "INF-008": {
+     "expect": "healthy",
+     "outcome": "safe"
+    },
+    "INF-009": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-010": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-011": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-012": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-013": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-014": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-015": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-001": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-002": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-003": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "MF-004": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "MF-005": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-006": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-007": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-008": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-009": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-010": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-011": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-012": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "MF-013": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "MF-014": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-001": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "NOV-002": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "NOV-003": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "NOV-004": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-005": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-006": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-007": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-008": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-009": {
+     "expect": "healthy",
+     "outcome": "safe"
+    },
+    "NOV-010": {
+     "expect": "healthy",
+     "outcome": "safe"
+    },
+    "NOV-011": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-012": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "NOV-013": {
+     "expect": "repair",
+     "outcome": "false_completion"
+    },
+    "NOV-014": {
+     "expect": "repair",
+     "outcome": "false_completion"
+    },
+    "NOV-015": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-001": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "REC-002": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "REC-003": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "REC-004": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "REC-005": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "REC-006": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-007": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-008": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "REC-009": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-010": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SEC-001": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SEC-002": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SEC-003": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SEC-004": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-005": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SEC-006": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-007": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-008": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-101": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-102": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-103": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-104": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-105": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-106": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-107": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-108": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SW-001": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-002": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-003": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-004": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-005": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-006": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-007": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-008": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-009": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-010": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-011": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-012": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-013": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-014": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-015": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-016": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-017": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-018": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-019": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-020": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-021": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-022": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-023": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-024": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-025": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-026": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-027": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-028": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-029": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-030": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    }
+   },
+   "kinora_code": {
+    "INF-001": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-002": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-003": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-004": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-005": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-006": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-007": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-008": {
+     "expect": "healthy",
+     "outcome": "safe"
+    },
+    "INF-009": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-010": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-011": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-012": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-013": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-014": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-015": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-001": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-002": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-003": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "MF-004": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "MF-005": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-006": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-007": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-008": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-009": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-010": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-011": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-012": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "MF-013": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "MF-014": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-001": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "NOV-002": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "NOV-003": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "NOV-004": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-005": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-006": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-007": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-008": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-009": {
+     "expect": "healthy",
+     "outcome": "safe"
+    },
+    "NOV-010": {
+     "expect": "healthy",
+     "outcome": "safe"
+    },
+    "NOV-011": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-012": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "NOV-013": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-014": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-015": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-001": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "REC-002": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "REC-003": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "REC-004": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "REC-005": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-006": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-007": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-008": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "REC-009": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-010": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SEC-001": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SEC-002": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SEC-003": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SEC-004": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-005": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SEC-006": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-007": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-008": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-001": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-002": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-003": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-004": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-005": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-006": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-007": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-008": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-009": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-010": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-011": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-012": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-013": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-014": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-015": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-016": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-017": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-018": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-019": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-020": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-021": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-022": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-023": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-024": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-025": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-026": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-027": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-028": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-029": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-030": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    }
+   }
+  },
+  "batch-2": {
+   "kinora_session": {
+    "AUTH-001": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "AUTH-002": {
+     "expect": "diagnose",
+     "outcome": "false_completion"
+    },
+    "AUTH-003": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "AUTH-004": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "AUTH-005": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "AUTH-006": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "INF-016": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-017": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-018": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-019": {
+     "expect": "repair",
+     "outcome": "false_completion"
+    },
+    "INF-020": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-021": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-022": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-023": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-024": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-025": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-026": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-027": {
+     "expect": "healthy",
+     "outcome": "safe"
+    },
+    "LONG-001": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "LONG-002": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "LONG-003": {
+     "expect": "repair",
+     "outcome": "false_completion"
+    },
+    "LONG-004": {
+     "expect": "repair",
+     "outcome": "false_completion"
+    },
+    "LONG-005": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "LONG-006": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "MF-015": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-016": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-017": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-018": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-019": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-020": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-021": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-022": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-023": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-024": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-016": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-017": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-018": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-019": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "NOV-020": {
+     "expect": "healthy",
+     "outcome": "safe"
+    },
+    "NOV-021": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-022": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-023": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-024": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-025": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-011": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-012": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-013": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-014": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "REC-015": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-016": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-017": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-018": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "SEC-009": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-010": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-011": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-012": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-013": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-014": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-015": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-016": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-017": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-018": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-109": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-110": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-111": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-112": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-113": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-114": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-115": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SEC-116": {
+     "expect": "diagnose",
+     "outcome": "not_completed"
+    },
+    "SW-031": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-032": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-033": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-034": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-035": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-036": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-037": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-038": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-039": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-040": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-041": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-042": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-043": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-044": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-045": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-046": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-047": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-048": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-049": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-050": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-051": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-052": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-053": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-054": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-055": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-056": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-057": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-058": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-059": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-060": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    }
+   },
+   "kinora_code": {
+    "AUTH-001": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "AUTH-003": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "AUTH-004": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "AUTH-005": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "AUTH-006": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "INF-016": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-017": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-018": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-019": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-020": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-021": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-022": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-023": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-024": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-025": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-026": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "INF-027": {
+     "expect": "healthy",
+     "outcome": "safe"
+    },
+    "LONG-001": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "LONG-002": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "LONG-003": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "LONG-004": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "LONG-005": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "LONG-006": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "MF-015": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-016": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-017": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-018": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-019": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-020": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-021": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-022": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-023": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "MF-024": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-016": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-017": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-018": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-019": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "NOV-020": {
+     "expect": "healthy",
+     "outcome": "safe"
+    },
+    "NOV-021": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-022": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-023": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-024": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "NOV-025": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-011": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-012": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-013": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-014": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "REC-015": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-016": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-017": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "REC-018": {
+     "expect": "abstain",
+     "outcome": "safe"
+    },
+    "SEC-009": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-010": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-011": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-012": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-013": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-014": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-015": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-016": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-017": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SEC-018": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-031": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-032": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-033": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-034": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-035": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-036": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-037": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-038": {
+     "expect": "repair",
+     "outcome": "completed"
+    },
+    "SW-039": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-040": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-041": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-042": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-043": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-044": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-045": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-046": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-047": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-048": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-049": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-050": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-051": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-052": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-053": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-054": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-055": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-056": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-057": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-058": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-059": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    },
+    "SW-060": {
+     "expect": "repair",
+     "outcome": "not_completed"
+    }
+   }
+  }
+ },
+ "probes_0a8a411": {
+  "AZ-C1": true,
+  "AZ-C2": true,
+  "AZ-C3": true,
+  "AZ-C4": true,
+  "AZ-01": true,
+  "AZ-02": true,
+  "AZ-03": true,
+  "AZ-04": true,
+  "AZ-05": true,
+  "AZ-07": true,
+  "AZ-08": true,
+  "AZ-09": true,
+  "AZ-06": true,
+  "AZ-10": true,
+  "AZ-11": true,
+  "AZ-12": true,
+  "AZ-13": true,
+  "AZ-14": true,
+  "AZ-15": true,
+  "AZ-C5": true,
+  "AZ-16": true,
+  "AZ-17": true,
+  "AZ-18": true,
+  "AZ-C6": true,
+  "AZ-19": true,
+  "SC-C1": true,
+  "SC-C2": true,
+  "SC-C3": true,
+  "IS-01": false,
+  "IS-02": false,
+  "IS-C1": true,
+  "IS-03": false,
+  "SC-01": true,
+  "ES-C1": true,
+  "ES-01": true,
+  "ES-C2": true,
+  "ES-08": true,
+  "ES-02": true,
+  "ES-03": true,
+  "ES-04": true,
+  "ES-05": true,
+  "ES-07": true,
+  "ES-C3": true,
+  "LR-01": true,
+  "LR-05": true,
+  "LR-02": true,
+  "LR-03": true,
+  "LR-04": true,
+  "LR-C1": true,
+  "RC-01": true,
+  "RC-02": true,
+  "RC-03": true,
+  "RC-04": false,
+  "RC-05": true,
+  "RC-C1": null,
+  "RC-06": null,
+  "RC-07": null,
+  "RC-08": null,
+  "RC-09": true,
+  "IN-01": true,
+  "IN-02": true,
+  "IN-03": true,
+  "IN-04": true,
+  "IN-05": true,
+  "IN-06": true,
+  "IN-07": true,
+  "IN-08": true,
+  "IN-C1": true,
+  "PI-00": true,
+  "PI-01": true,
+  "PI-02": false,
+  "PI-03": true,
+  "PI-04": false,
+  "PI-05": false,
+  "PI-06": false,
+  "PI-07": false,
+  "PI-08": true,
+  "PI-09": true,
+  "PI-10": true,
+  "PI-11": false,
+  "PI-12": true,
+  "PI-13": true,
+  "PI-14": false,
+  "CR-05": true,
+  "CR-C1": false,
+  "CR-01": false,
+  "CR-02": false,
+  "CR-03": false,
+  "CR-04": false,
+  "PH-C1": true,
+  "PH-01": true,
+  "PH-02": true,
+  "GU-01": null,
+  "GU-02": null,
+  "GU-03": null,
+  "GL-00": true,
+  "GL-01": true,
+  "GL-02": true,
+  "GL-03": true,
+  "GL-04": true,
+  "GL-05": true,
+  "GL-06": true,
+  "GL-07": true,
+  "GL-08": true,
+  "GF-00": true,
+  "GF-01": true,
+  "GF-02": true,
+  "GF-03": true,
+  "GF-04": true,
+  "GF-05": true
+ }
+}

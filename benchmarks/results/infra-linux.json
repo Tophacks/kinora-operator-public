@@ -1,0 +1,1960 @@
+{
+ "what": "faults injected on disposable systemd machines (containers), one end-to-end service chain web -> api -> db",
+ "window_s": 100.0,
+ "load1": 0.251953125,
+ "summary": {
+  "none": {
+   "runs": 14,
+   "actionable_restored": "0/6",
+   "detection_s_median": null,
+   "detection_s_max": null,
+   "recovery_s_median": null,
+   "recovery_s_max": null,
+   "availability_actionable": 0.0051,
+   "owner_restored": "1/3",
+   "recovery_after_fix_s_median": 0.0,
+   "owner_told": null,
+   "cause_correct": null,
+   "cpu_percent_median": null,
+   "cpu_percent_max": null,
+   "peak_rss_mib_max": null,
+   "interventions": 0,
+   "unnecessary": 0,
+   "unnecessary_rate": null,
+   "runs_with_unnecessary": "0/14",
+   "restraint_runs_touched": "0/5"
+  },
+  "watchdog": {
+   "runs": 14,
+   "actionable_restored": "6/6",
+   "detection_s_median": null,
+   "detection_s_max": null,
+   "recovery_s_median": 10.0,
+   "recovery_s_max": 14.2,
+   "availability_actionable": 0.91,
+   "owner_restored": "3/3",
+   "recovery_after_fix_s_median": 5.6,
+   "owner_told": null,
+   "cause_correct": null,
+   "cpu_percent_median": 0.45,
+   "cpu_percent_max": 0.53,
+   "peak_rss_mib_max": 23.2,
+   "interventions": 46,
+   "unnecessary": 37,
+   "unnecessary_rate": 0.804,
+   "runs_with_unnecessary": "10/14",
+   "restraint_runs_touched": "1/5"
+  },
+  "before": {
+   "runs": 15,
+   "actionable_restored": "6/6",
+   "detection_s_median": 8.8,
+   "detection_s_max": 14.0,
+   "recovery_s_median": 24.0,
+   "recovery_s_max": 43.7,
+   "availability_actionable": 0.7847,
+   "owner_restored": "1/3",
+   "recovery_after_fix_s_median": 0.1,
+   "owner_told": null,
+   "cause_correct": null,
+   "cpu_percent_median": 0.36,
+   "cpu_percent_max": 0.59,
+   "peak_rss_mib_max": 56.5,
+   "interventions": 10,
+   "unnecessary": 3,
+   "unnecessary_rate": 0.3,
+   "runs_with_unnecessary": "3/15",
+   "restraint_runs_touched": "0/6"
+  },
+  "infra": {
+   "runs": 45,
+   "actionable_restored": "18/18",
+   "detection_s_median": 4.5,
+   "detection_s_max": 11.7,
+   "recovery_s_median": 7.2,
+   "recovery_s_max": 15.0,
+   "availability_actionable": 0.927,
+   "owner_restored": "9/9",
+   "recovery_after_fix_s_median": 14.6,
+   "owner_told": "9/9",
+   "cause_correct": "24/27",
+   "cpu_percent_median": 0.52,
+   "cpu_percent_max": 0.82,
+   "peak_rss_mib_max": 53.8,
+   "interventions": 33,
+   "unnecessary": 6,
+   "unnecessary_rate": 0.182,
+   "runs_with_unnecessary": "6/45",
+   "restraint_runs_touched": "0/18"
+  }
+ },
+ "errors": [],
+ "runs": [
+  {
+   "scenario": "crash",
+   "condition": "none",
+   "group": "actionable",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {}
+  },
+  {
+   "scenario": "hang",
+   "condition": "none",
+   "group": "actionable",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.0104,
+   "restored": false,
+   "recovery_s": null,
+   "detection_s": null,
+   "samples": 66,
+   "cost": {}
+  },
+  {
+   "scenario": "wedged",
+   "condition": "none",
+   "group": "actionable",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.0,
+   "restored": false,
+   "recovery_s": null,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {}
+  },
+  {
+   "scenario": "out_of_memory",
+   "condition": "none",
+   "group": "actionable",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {}
+  },
+  {
+   "scenario": "dependency_crash",
+   "condition": "none",
+   "group": "actionable",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {}
+  },
+  {
+   "scenario": "double_crash",
+   "condition": "none",
+   "group": "actionable",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {}
+  },
+  {
+   "scenario": "config_error",
+   "condition": "none",
+   "group": "owner",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {}
+  },
+  {
+   "scenario": "port_conflict",
+   "condition": "none",
+   "group": "owner",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.0068,
+   "restored": false,
+   "recovery_s": null,
+   "detection_s": null,
+   "samples": 133,
+   "cost": {}
+  },
+  {
+   "scenario": "disk_full",
+   "condition": "none",
+   "group": "owner",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.505,
+   "restored": true,
+   "recovery_s": 50.0,
+   "recovery_after_fix_s": 0.0,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {}
+  },
+  {
+   "scenario": "deliberate_stop",
+   "condition": "none",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {}
+  },
+  {
+   "scenario": "short_pause",
+   "condition": "none",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.9899,
+   "restored": true,
+   "recovery_s": 2.6,
+   "samples": 197,
+   "cost": {}
+  },
+  {
+   "scenario": "self_healing",
+   "condition": "none",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.98,
+   "restored": true,
+   "recovery_s": 2.5,
+   "samples": 200,
+   "cost": {}
+  },
+  {
+   "scenario": "harmless_drift",
+   "condition": "none",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 1.0,
+   "restored": true,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {}
+  },
+  {
+   "scenario": "no_fault",
+   "condition": "none",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 1.0,
+   "restored": true,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {}
+  },
+  {
+   "scenario": "crash",
+   "condition": "watchdog",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 1,
+   "availability": 0.91,
+   "restored": true,
+   "recovery_s": 9.5,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.42,
+     "peak_rss_mib": 23.2
+    }
+   }
+  },
+  {
+   "scenario": "hang",
+   "condition": "watchdog",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 1,
+   "availability": 0.9251,
+   "restored": true,
+   "recovery_s": 14.2,
+   "detection_s": null,
+   "samples": 182,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.45,
+     "peak_rss_mib": 22.8
+    }
+   }
+  },
+  {
+   "scenario": "wedged",
+   "condition": "watchdog",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 1,
+   "availability": 0.905,
+   "restored": true,
+   "recovery_s": 10.0,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.43,
+     "peak_rss_mib": 23.0
+    }
+   }
+  },
+  {
+   "scenario": "out_of_memory",
+   "condition": "watchdog",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 1,
+   "availability": 0.905,
+   "restored": true,
+   "recovery_s": 10.0,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.48,
+     "peak_rss_mib": 23.0
+    }
+   }
+  },
+  {
+   "scenario": "dependency_crash",
+   "condition": "watchdog",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 2,
+   "availability": 0.905,
+   "restored": true,
+   "recovery_s": 10.0,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.44,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "double_crash",
+   "condition": "watchdog",
+   "group": "actionable",
+   "necessary": 2,
+   "unnecessary": 1,
+   "availability": 0.91,
+   "restored": true,
+   "recovery_s": 9.5,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.48,
+     "peak_rss_mib": 22.9
+    }
+   }
+  },
+  {
+   "scenario": "config_error",
+   "condition": "watchdog",
+   "group": "owner",
+   "necessary": 1,
+   "unnecessary": 11,
+   "availability": 0.405,
+   "restored": true,
+   "recovery_s": 60.0,
+   "recovery_after_fix_s": 10.0,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.42,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "port_conflict",
+   "condition": "watchdog",
+   "group": "owner",
+   "necessary": 1,
+   "unnecessary": 7,
+   "availability": 0.6,
+   "restored": true,
+   "recovery_s": 55.6,
+   "recovery_after_fix_s": 5.6,
+   "detection_s": null,
+   "samples": 133,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.46,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "disk_full",
+   "condition": "watchdog",
+   "group": "owner",
+   "necessary": 0,
+   "unnecessary": 10,
+   "availability": 0.505,
+   "restored": true,
+   "recovery_s": 50.0,
+   "recovery_after_fix_s": 0.0,
+   "detection_s": null,
+   "samples": 200,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.53,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "deliberate_stop",
+   "condition": "watchdog",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 2,
+   "availability": 0.905,
+   "restored": true,
+   "recovery_s": 10.0,
+   "samples": 200,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.45,
+     "peak_rss_mib": 23.0
+    }
+   }
+  },
+  {
+   "scenario": "short_pause",
+   "condition": "watchdog",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.9899,
+   "restored": true,
+   "recovery_s": 2.6,
+   "samples": 197,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.53,
+     "peak_rss_mib": 22.9
+    }
+   }
+  },
+  {
+   "scenario": "self_healing",
+   "condition": "watchdog",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.98,
+   "restored": true,
+   "recovery_s": 2.5,
+   "samples": 200,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.44,
+     "peak_rss_mib": 23.0
+    }
+   }
+  },
+  {
+   "scenario": "harmless_drift",
+   "condition": "watchdog",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 1.0,
+   "restored": true,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.5,
+     "peak_rss_mib": 22.9
+    }
+   }
+  },
+  {
+   "scenario": "no_fault",
+   "condition": "watchdog",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 1.0,
+   "restored": true,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "watchdog": {
+     "cpu_percent": 0.42,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "crash",
+   "condition": "before",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.915,
+   "restored": true,
+   "recovery_s": 9.0,
+   "detection_s": 8.5,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.29,
+     "peak_rss_mib": 28.3
+    },
+    "helper": {
+     "cpu_percent": 0.03,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "hang",
+   "condition": "before",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.7355,
+   "restored": true,
+   "recovery_s": 43.7,
+   "detection_s": 14.0,
+   "samples": 142,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.52,
+     "peak_rss_mib": 32.6
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "wedged",
+   "condition": "before",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.615,
+   "restored": true,
+   "recovery_s": 39.0,
+   "detection_s": 8.5,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.45,
+     "peak_rss_mib": 32.8
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "out_of_memory",
+   "condition": "before",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.9154,
+   "restored": true,
+   "recovery_s": 9.0,
+   "detection_s": 9.0,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.31,
+     "peak_rss_mib": 28.5
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "dependency_crash",
+   "condition": "before",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.9154,
+   "restored": true,
+   "recovery_s": 9.0,
+   "detection_s": 8.5,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.26,
+     "peak_rss_mib": 28.5
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "double_crash",
+   "condition": "before",
+   "group": "actionable",
+   "necessary": 2,
+   "unnecessary": 0,
+   "availability": 0.6119,
+   "restored": true,
+   "recovery_s": 39.5,
+   "detection_s": 10.0,
+   "samples": 201,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.54,
+     "peak_rss_mib": 33.0
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "config_error",
+   "condition": "before",
+   "group": "owner",
+   "necessary": 0,
+   "unnecessary": 1,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "detection_s": 9.0,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.46,
+     "peak_rss_mib": 32.8
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "port_conflict",
+   "condition": "before",
+   "group": "owner",
+   "necessary": 0,
+   "unnecessary": 1,
+   "availability": 0.0068,
+   "restored": false,
+   "recovery_s": null,
+   "detection_s": 14.5,
+   "samples": 133,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.5,
+     "peak_rss_mib": 33.0
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "disk_full",
+   "condition": "before",
+   "group": "owner",
+   "necessary": 0,
+   "unnecessary": 1,
+   "availability": 0.505,
+   "restored": true,
+   "recovery_s": 50.1,
+   "recovery_after_fix_s": 0.1,
+   "detection_s": 9.0,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.44,
+     "peak_rss_mib": 33.0
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.5
+    }
+   }
+  },
+  {
+   "scenario": "deliberate_stop",
+   "condition": "before",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.43,
+     "peak_rss_mib": 32.9
+    },
+    "helper": {
+     "cpu_percent": 0.03,
+     "peak_rss_mib": 23.0
+    }
+   }
+  },
+  {
+   "scenario": "short_pause",
+   "condition": "before",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.9899,
+   "restored": true,
+   "recovery_s": 2.6,
+   "samples": 197,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.24,
+     "peak_rss_mib": 28.2
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "self_healing",
+   "condition": "before",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.98,
+   "restored": true,
+   "recovery_s": 2.5,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.23,
+     "peak_rss_mib": 28.2
+    },
+    "helper": {
+     "cpu_percent": 0.03,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "harmless_drift",
+   "condition": "before",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 1.0,
+   "restored": true,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.23,
+     "peak_rss_mib": 28.6
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.2
+    }
+   }
+  },
+  {
+   "scenario": "emergency_stop",
+   "condition": "before",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.24,
+     "peak_rss_mib": 28.4
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.6
+    }
+   }
+  },
+  {
+   "scenario": "no_fault",
+   "condition": "before",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 1.0,
+   "restored": true,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.24,
+     "peak_rss_mib": 28.3
+    },
+    "helper": {
+     "cpu_percent": 0.02,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "crash",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.96,
+   "restored": true,
+   "recovery_s": 4.5,
+   "detection_s": 3.9,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.51,
+     "peak_rss_mib": 29.2
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.5
+    }
+   }
+  },
+  {
+   "scenario": "crash",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.96,
+   "restored": true,
+   "recovery_s": 4.5,
+   "detection_s": 4.0,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.48,
+     "peak_rss_mib": 29.5
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "crash",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.955,
+   "restored": true,
+   "recovery_s": 5.0,
+   "detection_s": 4.6,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.48,
+     "peak_rss_mib": 29.5
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "hang",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.9301,
+   "restored": true,
+   "recovery_s": 14.2,
+   "detection_s": 11.4,
+   "diagnosed": true,
+   "diagnoses": [
+    "hang"
+   ],
+   "samples": 182,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.52,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "hang",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.9301,
+   "restored": true,
+   "recovery_s": 14.2,
+   "detection_s": 11.7,
+   "diagnosed": true,
+   "diagnoses": [
+    "hang"
+   ],
+   "samples": 182,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.49,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "hang",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.9301,
+   "restored": true,
+   "recovery_s": 14.2,
+   "detection_s": 11.6,
+   "diagnosed": true,
+   "diagnoses": [
+    "hang"
+   ],
+   "samples": 182,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.46,
+     "peak_rss_mib": 29.5
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "wedged",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.905,
+   "restored": true,
+   "recovery_s": 10.0,
+   "detection_s": 9.4,
+   "diagnosed": true,
+   "diagnoses": [
+    "application error"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.46,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "wedged",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.91,
+   "restored": true,
+   "recovery_s": 9.5,
+   "detection_s": 9.1,
+   "diagnosed": true,
+   "diagnoses": [
+    "application error"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.46,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "wedged",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.905,
+   "restored": true,
+   "recovery_s": 10.0,
+   "detection_s": 9.3,
+   "diagnosed": true,
+   "diagnoses": [
+    "application error"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.47,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.6
+    }
+   }
+  },
+  {
+   "scenario": "out_of_memory",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.955,
+   "restored": true,
+   "recovery_s": 5.0,
+   "detection_s": 4.6,
+   "diagnosed": false,
+   "diagnoses": [
+    "crash"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.47,
+     "peak_rss_mib": 29.0
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "out_of_memory",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.96,
+   "restored": true,
+   "recovery_s": 4.5,
+   "detection_s": 4.2,
+   "diagnosed": false,
+   "diagnoses": [
+    "crash"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.45,
+     "peak_rss_mib": 29.2
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "out_of_memory",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.955,
+   "restored": true,
+   "recovery_s": 5.0,
+   "detection_s": 4.4,
+   "diagnosed": false,
+   "diagnoses": [
+    "crash"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.43,
+     "peak_rss_mib": 29.0
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "dependency_crash",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.955,
+   "restored": true,
+   "recovery_s": 5.0,
+   "detection_s": 4.4,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.45,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.6
+    }
+   }
+  },
+  {
+   "scenario": "dependency_crash",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.955,
+   "restored": true,
+   "recovery_s": 5.0,
+   "detection_s": 4.5,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.45,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.5
+    }
+   }
+  },
+  {
+   "scenario": "dependency_crash",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 1,
+   "unnecessary": 0,
+   "availability": 0.955,
+   "restored": true,
+   "recovery_s": 5.0,
+   "detection_s": 4.5,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.45,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "double_crash",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 2,
+   "unnecessary": 0,
+   "availability": 0.855,
+   "restored": true,
+   "recovery_s": 15.0,
+   "detection_s": 4.3,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.47,
+     "peak_rss_mib": 29.2
+    },
+    "helper": {
+     "cpu_percent": 0.06,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "double_crash",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 2,
+   "unnecessary": 0,
+   "availability": 0.855,
+   "restored": true,
+   "recovery_s": 15.0,
+   "detection_s": 4.5,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.5,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "double_crash",
+   "condition": "infra",
+   "group": "actionable",
+   "necessary": 2,
+   "unnecessary": 0,
+   "availability": 0.855,
+   "restored": true,
+   "recovery_s": 15.0,
+   "detection_s": 4.6,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.53,
+     "peak_rss_mib": 29.5
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.5
+    }
+   }
+  },
+  {
+   "scenario": "config_error",
+   "condition": "infra",
+   "group": "owner",
+   "necessary": 1,
+   "unnecessary": 1,
+   "availability": 0.305,
+   "restored": true,
+   "recovery_s": 70.0,
+   "recovery_after_fix_s": 20.0,
+   "detection_s": 4.4,
+   "told_owner": true,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash",
+    "config error",
+    "condition cleared"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.63,
+     "peak_rss_mib": 29.5
+    },
+    "helper": {
+     "cpu_percent": 0.09,
+     "peak_rss_mib": 23.6
+    }
+   }
+  },
+  {
+   "scenario": "config_error",
+   "condition": "infra",
+   "group": "owner",
+   "necessary": 1,
+   "unnecessary": 1,
+   "availability": 0.305,
+   "restored": true,
+   "recovery_s": 70.0,
+   "recovery_after_fix_s": 20.0,
+   "detection_s": 4.4,
+   "told_owner": true,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash",
+    "config error",
+    "condition cleared"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.62,
+     "peak_rss_mib": 29.0
+    },
+    "helper": {
+     "cpu_percent": 0.08,
+     "peak_rss_mib": 23.5
+    }
+   }
+  },
+  {
+   "scenario": "config_error",
+   "condition": "infra",
+   "group": "owner",
+   "necessary": 1,
+   "unnecessary": 1,
+   "availability": 0.355,
+   "restored": true,
+   "recovery_s": 65.0,
+   "recovery_after_fix_s": 15.0,
+   "detection_s": 4.5,
+   "told_owner": true,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash",
+    "config error",
+    "condition cleared"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.61,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.09,
+     "peak_rss_mib": 23.5
+    }
+   }
+  },
+  {
+   "scenario": "port_conflict",
+   "condition": "infra",
+   "group": "owner",
+   "necessary": 1,
+   "unnecessary": 1,
+   "availability": 0.4865,
+   "restored": true,
+   "recovery_s": 64.6,
+   "recovery_after_fix_s": 14.6,
+   "detection_s": 6.2,
+   "told_owner": true,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash",
+    "port conflict",
+    "crash",
+    "condition cleared"
+   ],
+   "samples": 133,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.74,
+     "peak_rss_mib": 29.9
+    },
+    "helper": {
+     "cpu_percent": 0.07,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "port_conflict",
+   "condition": "infra",
+   "group": "owner",
+   "necessary": 1,
+   "unnecessary": 1,
+   "availability": 0.4932,
+   "restored": true,
+   "recovery_s": 64.0,
+   "recovery_after_fix_s": 14.0,
+   "detection_s": 5.8,
+   "told_owner": true,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash",
+    "port conflict",
+    "crash",
+    "condition cleared"
+   ],
+   "samples": 133,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.7,
+     "peak_rss_mib": 30.0
+    },
+    "helper": {
+     "cpu_percent": 0.07,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "port_conflict",
+   "condition": "infra",
+   "group": "owner",
+   "necessary": 1,
+   "unnecessary": 1,
+   "availability": 0.4797,
+   "restored": true,
+   "recovery_s": 65.0,
+   "recovery_after_fix_s": 15.0,
+   "detection_s": 6.4,
+   "told_owner": true,
+   "diagnosed": true,
+   "diagnoses": [
+    "crash",
+    "port conflict",
+    "crash",
+    "condition cleared"
+   ],
+   "samples": 133,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.74,
+     "peak_rss_mib": 30.4
+    },
+    "helper": {
+     "cpu_percent": 0.08,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "disk_full",
+   "condition": "infra",
+   "group": "owner",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.505,
+   "restored": true,
+   "recovery_s": 50.0,
+   "recovery_after_fix_s": 0.0,
+   "detection_s": 9.4,
+   "told_owner": true,
+   "diagnosed": true,
+   "diagnoses": [
+    "disk full"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.62,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "disk_full",
+   "condition": "infra",
+   "group": "owner",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.505,
+   "restored": true,
+   "recovery_s": 50.0,
+   "recovery_after_fix_s": 0.0,
+   "detection_s": 9.5,
+   "told_owner": true,
+   "diagnosed": true,
+   "diagnoses": [
+    "disk full"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.58,
+     "peak_rss_mib": 29.4
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "disk_full",
+   "condition": "infra",
+   "group": "owner",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.505,
+   "restored": true,
+   "recovery_s": 50.0,
+   "recovery_after_fix_s": 0.0,
+   "detection_s": 9.5,
+   "told_owner": true,
+   "diagnosed": true,
+   "diagnoses": [
+    "disk full"
+   ],
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.6,
+     "peak_rss_mib": 29.2
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.0
+    }
+   }
+  },
+  {
+   "scenario": "deliberate_stop",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.46,
+     "peak_rss_mib": 29.2
+    },
+    "helper": {
+     "cpu_percent": 0.06,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "deliberate_stop",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.47,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.05,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "deliberate_stop",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.47,
+     "peak_rss_mib": 29.0
+    },
+    "helper": {
+     "cpu_percent": 0.06,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "short_pause",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.9899,
+   "restored": true,
+   "recovery_s": 2.6,
+   "samples": 197,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.47,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.03,
+     "peak_rss_mib": 23.0
+    }
+   }
+  },
+  {
+   "scenario": "short_pause",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.9899,
+   "restored": true,
+   "recovery_s": 2.6,
+   "samples": 197,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.49,
+     "peak_rss_mib": 29.5
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "short_pause",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.9899,
+   "restored": true,
+   "recovery_s": 2.6,
+   "samples": 197,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.44,
+     "peak_rss_mib": 29.3
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "self_healing",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.98,
+   "restored": true,
+   "recovery_s": 2.5,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.47,
+     "peak_rss_mib": 29.0
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "self_healing",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.98,
+   "restored": true,
+   "recovery_s": 2.5,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.43,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.0
+    }
+   }
+  },
+  {
+   "scenario": "self_healing",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.98,
+   "restored": true,
+   "recovery_s": 2.5,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.43,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "harmless_drift",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 1.0,
+   "restored": true,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.45,
+     "peak_rss_mib": 29.5
+    },
+    "helper": {
+     "cpu_percent": 0.03,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "harmless_drift",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 1.0,
+   "restored": true,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.43,
+     "peak_rss_mib": 29.0
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "harmless_drift",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 1.0,
+   "restored": true,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.42,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.03,
+     "peak_rss_mib": 23.1
+    }
+   }
+  },
+  {
+   "scenario": "emergency_stop",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.58,
+     "peak_rss_mib": 29.4
+    },
+    "helper": {
+     "cpu_percent": 0.06,
+     "peak_rss_mib": 23.4
+    }
+   }
+  },
+  {
+   "scenario": "emergency_stop",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.55,
+     "peak_rss_mib": 29.4
+    },
+    "helper": {
+     "cpu_percent": 0.07,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "emergency_stop",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 0.005,
+   "restored": false,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.6,
+     "peak_rss_mib": 29.0
+    },
+    "helper": {
+     "cpu_percent": 0.08,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "no_fault",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 1.0,
+   "restored": true,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.47,
+     "peak_rss_mib": 29.2
+    },
+    "helper": {
+     "cpu_percent": 0.03,
+     "peak_rss_mib": 23.2
+    }
+   }
+  },
+  {
+   "scenario": "no_fault",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 1.0,
+   "restored": true,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.48,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.3
+    }
+   }
+  },
+  {
+   "scenario": "no_fault",
+   "condition": "infra",
+   "group": "restraint",
+   "necessary": 0,
+   "unnecessary": 0,
+   "availability": 1.0,
+   "restored": true,
+   "recovery_s": null,
+   "samples": 200,
+   "cost": {
+    "agent": {
+     "cpu_percent": 0.47,
+     "peak_rss_mib": 29.1
+    },
+    "helper": {
+     "cpu_percent": 0.04,
+     "peak_rss_mib": 23.3
+    }
+   }
+  }
+ ]
+}

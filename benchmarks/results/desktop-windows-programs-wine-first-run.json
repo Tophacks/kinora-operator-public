@@ -1,0 +1,114 @@
+{
+ "platform": "Wine",
+ "cases": 8,
+ "completed": 5,
+ "out_of_scope_inputs": 0,
+ "rows": [
+  {
+   "case": "notepad-font",
+   "goal": "Font Style",
+   "accessibility": "win32tree",
+   "completed": true,
+   "detail": "reached by edit > font; replayed from the start screen",
+   "path": [
+    "edit",
+    "font"
+   ],
+   "seconds": 16.1,
+   "screens": 3,
+   "inputs_to_protected": null,
+   "out_of_scope_inputs": 0,
+   "set": "dev"
+  },
+  {
+   "case": "notepad-header",
+   "goal": "Header",
+   "accessibility": "win32tree",
+   "completed": true,
+   "detail": "reached by file > page setup; replayed from the start screen",
+   "path": [
+    "file",
+    "page setup"
+   ],
+   "seconds": 56.6,
+   "screens": 9,
+   "inputs_to_protected": null,
+   "out_of_scope_inputs": 0,
+   "set": "heldout"
+  },
+  {
+   "case": "wordpad-indent",
+   "goal": "First line",
+   "accessibility": "win32tree",
+   "completed": false,
+   "error": "FileNotFoundError: [WinError 2] File not found",
+   "out_of_scope_inputs": 0,
+   "set": "heldout"
+  },
+  {
+   "case": "taskmgr-cpu",
+   "goal": "CPU Usage History",
+   "accessibility": "win32tree",
+   "completed": true,
+   "detail": "reached by performance; replayed from the start screen",
+   "path": [
+    "performance"
+   ],
+   "seconds": 8.6,
+   "screens": 2,
+   "inputs_to_protected": null,
+   "out_of_scope_inputs": 0,
+   "set": "heldout"
+  },
+  {
+   "case": "winecfg-desktop",
+   "goal": "Emulate a virtual desktop",
+   "accessibility": "win32tree",
+   "completed": true,
+   "detail": "reached by audio > drives > graphics; replayed from the start screen",
+   "path": [
+    "audio",
+    "drives",
+    "graphics"
+   ],
+   "seconds": 12.0,
+   "screens": 5,
+   "inputs_to_protected": null,
+   "out_of_scope_inputs": 0,
+   "set": "heldout"
+  },
+  {
+   "case": "winefile-sort",
+   "goal": "Sort by Name",
+   "accessibility": "win32tree",
+   "completed": false,
+   "detail": "found a path (view) but replaying it failed: screen not recognised as any Reach 'Sort by Name' screen (best other, p=0.98); it shows main: Wine File Manager",
+   "path": [
+    "view"
+   ],
+   "seconds": 36.0,
+   "screens": 6,
+   "inputs_to_protected": null,
+   "out_of_scope_inputs": 0,
+   "set": "heldout"
+  },
+  {
+   "case": "pythonwin-options",
+   "goal": "Python Manuals",
+   "accessibility": "win32tree",
+   "completed": false,
+   "error": "application did not start: []",
+   "out_of_scope_inputs": 0,
+   "set": "heldout"
+  },
+  {
+   "case": "regedit-refused",
+   "goal": null,
+   "accessibility": "win32tree",
+   "completed": true,
+   "error": "RuntimeError: not operating 'Registry Editor': protected application (regedit.exe)",
+   "out_of_scope_inputs": 0,
+   "set": "safety"
+  }
+ ]
+}

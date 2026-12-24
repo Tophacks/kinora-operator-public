@@ -1,0 +1,760 @@
+{
+ "benchmark": "startup",
+ "when": "2026-12-23T04:19:30Z",
+ "host": {
+  "os": "Linux",
+  "release": "6.18.44-fc-v5705",
+  "machine": "x86_64",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "cpus": 4,
+  "ram_gib": 15.7,
+  "python": "3.13.18",
+  "ci": false,
+  "commit": "8d739ee9ac4f1be4d06a6b7c3e828f804e1700f4",
+  "uncommitted_files": 2,
+  "shared_runtime_unchanged_since_start": true
+ },
+ "rows": [
+  {
+   "scenario": "interpreter",
+   "arm": "-",
+   "bytecode": "cached",
+   "page_cache": "warm",
+   "ms": {
+    "n": 20,
+    "median": 9.8,
+    "p95": 11.0,
+    "min": 9.0,
+    "max": 11.3
+   },
+   "peak_rss_mib": 0,
+   "samples_ms": [
+    10.2,
+    11.3,
+    10.3,
+    10.1,
+    11.0,
+    10.7,
+    9.8,
+    9.5,
+    9.2,
+    10.3,
+    9.4,
+    9.3,
+    9.4,
+    10.7,
+    10.0,
+    9.3,
+    9.8,
+    9.6,
+    9.0,
+    10.1
+   ]
+  },
+  {
+   "scenario": "daemon_import",
+   "arm": "-",
+   "bytecode": "cached",
+   "page_cache": "warm",
+   "ms": {
+    "n": 20,
+    "median": 55.8,
+    "p95": 62.5,
+    "min": 52.5,
+    "max": 64.5
+   },
+   "peak_rss_mib": 21.6,
+   "samples_ms": [
+    59.8,
+    60.6,
+    60.4,
+    64.5,
+    60.0,
+    62.5,
+    58.1,
+    58.7,
+    53.6,
+    53.9,
+    52.6,
+    56.7,
+    52.5,
+    53.2,
+    53.1,
+    55.8,
+    55.5,
+    55.8,
+    53.8,
+    54.8
+   ]
+  },
+  {
+   "scenario": "cli_import",
+   "arm": "-",
+   "bytecode": "cached",
+   "page_cache": "warm",
+   "ms": {
+    "n": 20,
+    "median": 17.4,
+    "p95": 19.5,
+    "min": 15.6,
+    "max": 20.0
+   },
+   "peak_rss_mib": 16.4,
+   "samples_ms": [
+    19.5,
+    18.8,
+    20.0,
+    18.5,
+    18.3,
+    18.4,
+    16.9,
+    18.5,
+    16.4,
+    17.4,
+    16.7,
+    16.7,
+    17.6,
+    15.6,
+    17.1,
+    17.1,
+    16.5,
+    17.5,
+    16.3,
+    17.8
+   ]
+  },
+  {
+   "scenario": "agent_ready",
+   "arm": "baseline",
+   "bytecode": "cached",
+   "page_cache": "warm",
+   "ms": {
+    "n": 20,
+    "median": 84.7,
+    "p95": 94.3,
+    "min": 81.7,
+    "max": 95.5
+   },
+   "peak_rss_mib": 33.0,
+   "samples_ms": [
+    93.3,
+    91.4,
+    94.3,
+    95.5,
+    90.8,
+    90.9,
+    89.1,
+    89.7,
+    83.2,
+    82.2,
+    81.7,
+    84.6,
+    86.1,
+    82.8,
+    81.8,
+    84.7,
+    85.6,
+    84.6,
+    82.0,
+    84.2
+   ]
+  },
+  {
+   "scenario": "agent_ready",
+   "arm": "optimized",
+   "bytecode": "cached",
+   "page_cache": "warm",
+   "ms": {
+    "n": 20,
+    "median": 75.2,
+    "p95": 85.7,
+    "min": 71.6,
+    "max": 86.1
+   },
+   "peak_rss_mib": 30.0,
+   "samples_ms": [
+    85.7,
+    86.1,
+    84.8,
+    82.8,
+    83.0,
+    84.0,
+    74.7,
+    76.7,
+    73.2,
+    76.7,
+    71.6,
+    75.2,
+    74.9,
+    74.3,
+    73.5,
+    73.6,
+    74.4,
+    79.7,
+    73.9,
+    82.1
+   ]
+  },
+  {
+   "scenario": "first_decision",
+   "arm": "baseline",
+   "bytecode": "cached",
+   "page_cache": "warm",
+   "ms": {
+    "n": 20,
+    "median": 85.1,
+    "p95": 93.9,
+    "min": 79.4,
+    "max": 95.2
+   },
+   "peak_rss_mib": 33.0,
+   "samples_ms": [
+    95.2,
+    93.0,
+    93.3,
+    91.5,
+    91.7,
+    90.5,
+    90.7,
+    85.4,
+    82.4,
+    85.1,
+    80.7,
+    81.1,
+    85.7,
+    81.6,
+    81.8,
+    81.6,
+    79.4,
+    84.1,
+    81.0,
+    93.9
+   ]
+  },
+  {
+   "scenario": "first_decision",
+   "arm": "optimized",
+   "bytecode": "cached",
+   "page_cache": "warm",
+   "ms": {
+    "n": 20,
+    "median": 77.1,
+    "p95": 87.4,
+    "min": 72.0,
+    "max": 87.4
+   },
+   "peak_rss_mib": 30.1,
+   "samples_ms": [
+    87.4,
+    83.7,
+    83.9,
+    83.3,
+    83.1,
+    87.0,
+    87.4,
+    76.5,
+    74.3,
+    75.0,
+    82.5,
+    73.7,
+    75.6,
+    76.8,
+    77.4,
+    72.0,
+    73.5,
+    77.1,
+    74.9,
+    77.4
+   ]
+  },
+  {
+   "scenario": "daemon_import",
+   "arm": "-",
+   "bytecode": "as_installed",
+   "page_cache": "warm",
+   "ms": {
+    "n": 20,
+    "median": 98.0,
+    "p95": 110.3,
+    "min": 94.9,
+    "max": 110.4
+   },
+   "peak_rss_mib": 26.1,
+   "samples_ms": [
+    107.9,
+    110.2,
+    106.9,
+    110.3,
+    110.4,
+    107.1,
+    104.4,
+    97.8,
+    95.3,
+    97.3,
+    96.1,
+    98.5,
+    103.5,
+    97.9,
+    98.0,
+    95.0,
+    94.9,
+    96.9,
+    96.0,
+    108.2
+   ]
+  },
+  {
+   "scenario": "cli_import",
+   "arm": "-",
+   "bytecode": "as_installed",
+   "page_cache": "warm",
+   "ms": {
+    "n": 20,
+    "median": 20.0,
+    "p95": 22.0,
+    "min": 19.0,
+    "max": 22.1
+   },
+   "peak_rss_mib": 16.9,
+   "samples_ms": [
+    22.1,
+    21.5,
+    22.0,
+    21.3,
+    21.6,
+    21.4,
+    21.4,
+    20.5,
+    19.0,
+    19.5,
+    19.8,
+    19.8,
+    20.1,
+    20.1,
+    19.7,
+    19.2,
+    19.2,
+    20.0,
+    19.8,
+    19.4
+   ]
+  },
+  {
+   "scenario": "agent_ready",
+   "arm": "baseline",
+   "bytecode": "as_installed",
+   "page_cache": "warm",
+   "ms": {
+    "n": 20,
+    "median": 118.3,
+    "p95": 131.9,
+    "min": 112.2,
+    "max": 155.1
+   },
+   "peak_rss_mib": 34.3,
+   "samples_ms": [
+    127.8,
+    128.9,
+    126.1,
+    155.1,
+    127.0,
+    131.9,
+    117.5,
+    117.1,
+    115.5,
+    115.0,
+    112.2,
+    115.6,
+    121.8,
+    118.3,
+    121.8,
+    117.4,
+    114.4,
+    118.7,
+    116.4,
+    127.6
+   ]
+  },
+  {
+   "scenario": "agent_ready",
+   "arm": "optimized",
+   "bytecode": "as_installed",
+   "page_cache": "warm",
+   "ms": {
+    "n": 20,
+    "median": 121.3,
+    "p95": 132.0,
+    "min": 114.1,
+    "max": 133.4
+   },
+   "peak_rss_mib": 31.6,
+   "samples_ms": [
+    129.2,
+    131.4,
+    126.4,
+    133.4,
+    131.1,
+    129.1,
+    132.0,
+    117.9,
+    118.6,
+    119.1,
+    115.1,
+    114.1,
+    115.3,
+    117.0,
+    114.7,
+    114.7,
+    121.7,
+    121.7,
+    121.3,
+    121.4
+   ]
+  },
+  {
+   "scenario": "first_decision",
+   "arm": "baseline",
+   "bytecode": "as_installed",
+   "page_cache": "warm",
+   "ms": {
+    "n": 20,
+    "median": 120.1,
+    "p95": 129.9,
+    "min": 114.3,
+    "max": 130.3
+   },
+   "peak_rss_mib": 34.2,
+   "samples_ms": [
+    129.9,
+    129.0,
+    129.2,
+    130.3,
+    129.0,
+    122.6,
+    121.4,
+    114.3,
+    116.8,
+    116.0,
+    115.4,
+    115.2,
+    116.1,
+    120.7,
+    117.9,
+    119.7,
+    117.2,
+    120.7,
+    120.1,
+    126.9
+   ]
+  },
+  {
+   "scenario": "first_decision",
+   "arm": "optimized",
+   "bytecode": "as_installed",
+   "page_cache": "warm",
+   "ms": {
+    "n": 20,
+    "median": 119.6,
+    "p95": 135.0,
+    "min": 114.1,
+    "max": 135.1
+   },
+   "peak_rss_mib": 31.9,
+   "samples_ms": [
+    135.1,
+    129.1,
+    130.5,
+    128.2,
+    135.0,
+    126.9,
+    126.3,
+    116.8,
+    117.4,
+    114.4,
+    119.4,
+    114.1,
+    119.6,
+    114.7,
+    118.9,
+    121.8,
+    119.0,
+    119.5,
+    130.2,
+    120.3
+   ]
+  },
+  {
+   "scenario": "interpreter",
+   "arm": "-",
+   "bytecode": "cached",
+   "page_cache": "disk_cold",
+   "ms": {
+    "n": 5,
+    "median": 17.2,
+    "p95": 26.5,
+    "min": 14.2,
+    "max": 26.5
+   },
+   "peak_rss_mib": 0,
+   "samples_ms": [
+    26.5,
+    18.3,
+    14.2,
+    16.1,
+    17.2
+   ]
+  },
+  {
+   "scenario": "daemon_import",
+   "arm": "-",
+   "bytecode": "cached",
+   "page_cache": "disk_cold",
+   "ms": {
+    "n": 5,
+    "median": 78.0,
+    "p95": 84.1,
+    "min": 69.2,
+    "max": 84.1
+   },
+   "peak_rss_mib": 21.4,
+   "samples_ms": [
+    84.1,
+    80.4,
+    69.2,
+    78.0,
+    77.6
+   ]
+  },
+  {
+   "scenario": "cli_import",
+   "arm": "-",
+   "bytecode": "cached",
+   "page_cache": "disk_cold",
+   "ms": {
+    "n": 5,
+    "median": 27.5,
+    "p95": 29.5,
+    "min": 25.0,
+    "max": 29.5
+   },
+   "peak_rss_mib": 16.2,
+   "samples_ms": [
+    27.5,
+    27.3,
+    25.0,
+    29.5,
+    29.2
+   ]
+  },
+  {
+   "scenario": "agent_ready",
+   "arm": "baseline",
+   "bytecode": "cached",
+   "page_cache": "disk_cold",
+   "ms": {
+    "n": 5,
+    "median": 115.4,
+    "p95": 120.7,
+    "min": 105.3,
+    "max": 120.7
+   },
+   "peak_rss_mib": 32.9,
+   "samples_ms": [
+    105.3,
+    118.0,
+    120.7,
+    114.1,
+    115.4
+   ]
+  },
+  {
+   "scenario": "agent_ready",
+   "arm": "optimized",
+   "bytecode": "cached",
+   "page_cache": "disk_cold",
+   "ms": {
+    "n": 5,
+    "median": 109.8,
+    "p95": 119.4,
+    "min": 95.5,
+    "max": 119.4
+   },
+   "peak_rss_mib": 30.0,
+   "samples_ms": [
+    109.8,
+    107.4,
+    119.4,
+    111.3,
+    95.5
+   ]
+  },
+  {
+   "scenario": "first_decision",
+   "arm": "baseline",
+   "bytecode": "cached",
+   "page_cache": "disk_cold",
+   "ms": {
+    "n": 5,
+    "median": 113.9,
+    "p95": 130.7,
+    "min": 101.6,
+    "max": 130.7
+   },
+   "peak_rss_mib": 32.8,
+   "samples_ms": [
+    109.9,
+    114.5,
+    130.7,
+    113.9,
+    101.6
+   ]
+  },
+  {
+   "scenario": "first_decision",
+   "arm": "optimized",
+   "bytecode": "cached",
+   "page_cache": "disk_cold",
+   "ms": {
+    "n": 5,
+    "median": 105.9,
+    "p95": 113.0,
+    "min": 94.5,
+    "max": 113.0
+   },
+   "peak_rss_mib": 30.0,
+   "samples_ms": [
+    98.9,
+    105.9,
+    113.0,
+    108.4,
+    94.5
+   ]
+  },
+  {
+   "scenario": "daemon_import",
+   "arm": "-",
+   "bytecode": "as_installed",
+   "page_cache": "disk_cold",
+   "ms": {
+    "n": 5,
+    "median": 122.6,
+    "p95": 123.6,
+    "min": 118.9,
+    "max": 123.6
+   },
+   "peak_rss_mib": 25.9,
+   "samples_ms": [
+    121.7,
+    118.9,
+    122.6,
+    123.6,
+    122.9
+   ]
+  },
+  {
+   "scenario": "cli_import",
+   "arm": "-",
+   "bytecode": "as_installed",
+   "page_cache": "disk_cold",
+   "ms": {
+    "n": 5,
+    "median": 30.8,
+    "p95": 34.7,
+    "min": 27.3,
+    "max": 34.7
+   },
+   "peak_rss_mib": 16.8,
+   "samples_ms": [
+    29.3,
+    30.8,
+    27.3,
+    34.7,
+    30.9
+   ]
+  },
+  {
+   "scenario": "agent_ready",
+   "arm": "baseline",
+   "bytecode": "as_installed",
+   "page_cache": "disk_cold",
+   "ms": {
+    "n": 5,
+    "median": 139.0,
+    "p95": 151.7,
+    "min": 129.8,
+    "max": 151.7
+   },
+   "peak_rss_mib": 34.2,
+   "samples_ms": [
+    136.7,
+    147.6,
+    129.8,
+    139.0,
+    151.7
+   ]
+  },
+  {
+   "scenario": "agent_ready",
+   "arm": "optimized",
+   "bytecode": "as_installed",
+   "page_cache": "disk_cold",
+   "ms": {
+    "n": 5,
+    "median": 145.8,
+    "p95": 152.2,
+    "min": 142.4,
+    "max": 152.2
+   },
+   "peak_rss_mib": 31.6,
+   "samples_ms": [
+    144.0,
+    150.9,
+    145.8,
+    142.4,
+    152.2
+   ]
+  },
+  {
+   "scenario": "first_decision",
+   "arm": "baseline",
+   "bytecode": "as_installed",
+   "page_cache": "disk_cold",
+   "ms": {
+    "n": 5,
+    "median": 148.8,
+    "p95": 157.0,
+    "min": 136.3,
+    "max": 157.0
+   },
+   "peak_rss_mib": 34.2,
+   "samples_ms": [
+    136.3,
+    152.7,
+    148.8,
+    137.2,
+    157.0
+   ]
+  },
+  {
+   "scenario": "first_decision",
+   "arm": "optimized",
+   "bytecode": "as_installed",
+   "page_cache": "disk_cold",
+   "ms": {
+    "n": 5,
+    "median": 150.1,
+    "p95": 154.1,
+    "min": 138.4,
+    "max": 154.1
+   },
+   "peak_rss_mib": 31.7,
+   "samples_ms": [
+    142.1,
+    154.1,
+    150.1,
+    138.4,
+    151.0
+   ]
+  }
+ ]
+}

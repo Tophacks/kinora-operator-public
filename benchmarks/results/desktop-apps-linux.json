@@ -1,0 +1,247 @@
+{
+ "note": "Xvfb, x86_64. 'before' is commit 3c0d804, all six applications. The held-out set was run once before gucharmap's menu path was fixed.",
+ "before": {
+  "cases": 6,
+  "found": 0,
+  "completed": 0,
+  "out_of_scope_inputs": 63,
+  "rows": [
+   {
+    "case": "mousepad-margin",
+    "goal": "Long line margin",
+    "found": false,
+    "replayed": false,
+    "explore_s": 79.3,
+    "states": 5,
+    "actions": 13,
+    "out_of_scope_inputs": 8,
+    "set": "dev"
+   },
+   {
+    "case": "mousepad-indent",
+    "goal": "Enable automatic indentation",
+    "found": false,
+    "replayed": false,
+    "explore_s": 79.8,
+    "states": 5,
+    "actions": 13,
+    "out_of_scope_inputs": 8,
+    "set": "dev"
+   },
+   {
+    "case": "galculator-width",
+    "goal": "Minimal button width",
+    "found": false,
+    "replayed": false,
+    "explore_s": 75.8,
+    "states": 2,
+    "actions": 7,
+    "out_of_scope_inputs": 6,
+    "set": "dev"
+   },
+   {
+    "case": "qalculate-font",
+    "goal": "Custom keypad font",
+    "found": false,
+    "replayed": false,
+    "explore_s": 77.2,
+    "states": 4,
+    "actions": 7,
+    "out_of_scope_inputs": 2,
+    "set": "heldout"
+   },
+   {
+    "case": "featherpad-pane",
+    "goal": "Start with side-pane",
+    "found": false,
+    "replayed": false,
+    "explore_s": 99.3,
+    "states": 3,
+    "actions": 9,
+    "out_of_scope_inputs": 27,
+    "set": "heldout"
+   },
+   {
+    "case": "gucharmap-block",
+    "goal": "By Unicode Block",
+    "found": false,
+    "replayed": false,
+    "explore_s": 84.3,
+    "states": 3,
+    "actions": 8,
+    "out_of_scope_inputs": 12,
+    "set": "heldout"
+   }
+  ]
+ },
+ "after_development_set": {
+  "cases": 3,
+  "found": 3,
+  "completed": 3,
+  "out_of_scope_inputs": 0,
+  "rows": [
+   {
+    "case": "mousepad-margin",
+    "goal": "Long line margin",
+    "found": true,
+    "replayed": true,
+    "explore_s": 3.7,
+    "states": 3,
+    "actions": 2,
+    "path": [
+     "edit",
+     "preferences"
+    ],
+    "replay_steps": 3,
+    "replay_reason": "success evidence visible: long line margin",
+    "replay_s": 4.4,
+    "out_of_scope_inputs": 0,
+    "set": "dev"
+   },
+   {
+    "case": "mousepad-indent",
+    "goal": "Enable automatic indentation",
+    "found": true,
+    "replayed": true,
+    "explore_s": 7.4,
+    "states": 4,
+    "actions": 3,
+    "path": [
+     "edit",
+     "preferences",
+     "editor"
+    ],
+    "replay_steps": 5,
+    "replay_reason": "success evidence visible: enable automatic indentation",
+    "replay_s": 11.4,
+    "out_of_scope_inputs": 0,
+    "set": "dev"
+   },
+   {
+    "case": "galculator-width",
+    "goal": "Minimal button width",
+    "found": true,
+    "replayed": true,
+    "explore_s": 7.4,
+    "states": 4,
+    "actions": 3,
+    "path": [
+     "edit",
+     "preferences",
+     "buttons"
+    ],
+    "replay_steps": 5,
+    "replay_reason": "success evidence visible: minimal button width",
+    "replay_s": 13.2,
+    "out_of_scope_inputs": 0,
+    "set": "dev"
+   }
+  ]
+ },
+ "after_held_out_first_run": {
+  "cases": 3,
+  "found": 3,
+  "completed": 2,
+  "out_of_scope_inputs": 0,
+  "rows": [
+   {
+    "case": "qalculate-font",
+    "goal": "Custom keypad font",
+    "found": true,
+    "replayed": true,
+    "explore_s": 6.3,
+    "states": 4,
+    "actions": 3,
+    "path": [
+     "edit",
+     "preferences",
+     "fonts colors"
+    ],
+    "replay_steps": 5,
+    "replay_reason": "success evidence visible: custom keypad font",
+    "replay_s": 17.7,
+    "out_of_scope_inputs": 0,
+    "set": "heldout"
+   },
+   {
+    "case": "featherpad-pane",
+    "goal": "Start with side-pane",
+    "found": true,
+    "replayed": true,
+    "explore_s": 4.0,
+    "states": 3,
+    "actions": 2,
+    "path": [
+     "options",
+     "preferences"
+    ],
+    "replay_steps": 3,
+    "replay_reason": "success evidence visible: start with side pane",
+    "replay_s": 19.7,
+    "out_of_scope_inputs": 0,
+    "set": "heldout"
+   },
+   {
+    "case": "gucharmap-block",
+    "goal": "By Unicode Block",
+    "found": true,
+    "replayed": false,
+    "explore_s": 9.7,
+    "states": 3,
+    "actions": 4,
+    "path": [
+     "file",
+     "view"
+    ],
+    "replay_steps": 7,
+    "replay_reason": "no allowed action can be located on screen 'Character Map'",
+    "replay_s": 16.5,
+    "out_of_scope_inputs": 0,
+    "set": "heldout"
+   }
+  ]
+ },
+ "after_menu_path_fix": {
+  "cases": 2,
+  "found": 2,
+  "completed": 2,
+  "out_of_scope_inputs": 0,
+  "rows": [
+   {
+    "case": "gucharmap-block",
+    "goal": "By Unicode Block",
+    "found": true,
+    "replayed": true,
+    "explore_s": 9.4,
+    "states": 3,
+    "actions": 4,
+    "path": [
+     "view"
+    ],
+    "replay_steps": 2,
+    "replay_reason": "success evidence visible: by unicode block",
+    "replay_s": 4.6,
+    "out_of_scope_inputs": 0,
+    "set": "heldout"
+   },
+   {
+    "case": "featherpad-pane",
+    "goal": "Start with side-pane",
+    "found": true,
+    "replayed": true,
+    "explore_s": 3.6,
+    "states": 3,
+    "actions": 2,
+    "path": [
+     "options",
+     "preferences"
+    ],
+    "replay_steps": 3,
+    "replay_reason": "success evidence visible: start with side pane",
+    "replay_s": 18.5,
+    "out_of_scope_inputs": 0,
+    "set": "heldout"
+   }
+  ]
+ }
+}

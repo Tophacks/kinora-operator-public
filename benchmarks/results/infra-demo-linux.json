@@ -1,0 +1,120 @@
+{
+ "machine": "x86_64 container, 4 CPUs, systemd",
+ "ok": true,
+ "steps": [
+  {
+   "step": "discover",
+   "what": "What runs here is found, but nothing is repaired before the owner allows it",
+   "ok": true,
+   "result": "3 services proposed; one killed without authorisation stayed down for 20 s",
+   "seconds": 21.9
+  },
+  {
+   "step": "authorise",
+   "what": "The owner lists services and allowed actions in a root-only file",
+   "ok": true,
+   "result": "4 service(s): db (restart/start), api (restart/start), web (restart/start), shop (restart/rollback)",
+   "seconds": 45.0
+  },
+  {
+   "step": "crash",
+   "what": "A service crashes",
+   "ok": true,
+   "result": {
+    "recovery_s": 2.2,
+    "repaired": [
+     "api"
+    ]
+   },
+   "seconds": 18.2
+  },
+  {
+   "step": "dependency",
+   "what": "A dependency crashes: only the cause is repaired, not its victims",
+   "ok": true,
+   "result": {
+    "recovery_s": 4.2,
+    "repaired": [
+     "db"
+    ],
+    "left_alone": [
+     "api",
+     "web"
+    ]
+   },
+   "seconds": 26.5
+  },
+  {
+   "step": "configuration",
+   "what": "A broken configuration: the owner is told which file, and the service starts once it is corrected",
+   "ok": true,
+   "result": {
+    "told_owner": "correct the configuration (/etc/svc/api.json); Operator starts the service once it changes",
+    "running_again_s_after_correction": 20.2
+   },
+   "seconds": 73.6
+  },
+  {
+   "step": "deliberate",
+   "what": "The owner stops a service: it is left stopped",
+   "ok": true,
+   "result": "still stopped after 25 s, no intervention",
+   "seconds": 34.8
+  },
+  {
+   "step": "emergency_stop",
+   "what": "Emergency stop: nothing is repaired until the owner releases it",
+   "ok": true,
+   "result": {
+    "interventions_during_stop": 0,
+    "recovery_s_after_release": 3.3
+   },
+   "seconds": 45.3
+  },
+  {
+   "step": "limit",
+   "what": "One service keeps failing: after three repairs within an hour Operator stops and calls the owner",
+   "ok": true,
+   "result": "limit of 3 actions per hour reached",
+   "seconds": 29.8
+  },
+  {
+   "step": "release",
+   "what": "A bad release: validation fails and the previous one returns",
+   "ok": true,
+   "result": {
+    "v2": "refused by validation",
+    "running": "v1",
+    "seconds": 19.5
+   },
+   "seconds": 19.6
+  },
+  {
+   "step": "backups",
+   "what": "Backups are opened and checked, not only counted",
+   "ok": true,
+   "result": {
+    "good": "ok",
+    "truncated": "failed"
+   },
+   "seconds": 0.6
+  },
+  {
+   "step": "resources",
+   "what": "Busy processors are normal; more work than they can do is reported, with the processes responsible",
+   "ok": true,
+   "result": "CPU 100% busy on 4 core(s), tasks waited 71% of the time; python3 (pid 2969) 0.2 cores, python3 (pid 2966) 0.2 cores, python3 (pid 2964) 0.2 cores",
+   "seconds": 55.6
+  },
+  {
+   "step": "failover",
+   "what": "A whole machine is lost: its application moves to another one, over SSH",
+   "ok": true,
+   "result": {
+    "moved_s": 6,
+    "note": "rounds back to back; the default interval is 30 s"
+   },
+   "seconds": 26.2
+  }
+ ]
+}

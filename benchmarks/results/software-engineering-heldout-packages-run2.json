@@ -1,0 +1,844 @@
+{
+ "split": "held-out",
+ "seed": 20260,
+ "budget_s": 40,
+ "package_budget_s": 150,
+ "max_candidates": 400,
+ "jobs": 4,
+ "engine_commit": "7dcb1ece0a52d00e8b604ffc6044b354206bcbb8",
+ "note": "Second run, packages only, after fixing test discovery defects found by the first run. No repair rule was changed.",
+ "excluded": [
+  {
+   "id": "boltons",
+   "kind": "package",
+   "lang": "python",
+   "excluded": "the released package fails its own tests here: tons/tests/conftest.py' for hook 'pytest_ignore_collect' hookimpl definition: pytest_ignore_collect(path, config) Argument(s) {'path'} are declared in the hookimpl but can not be found in the hookspec"
+  },
+  {
+   "id": "natsort",
+   "kind": "package",
+   "lang": "python",
+   "excluded": "the released package fails its own tests here: OR tests/test_final_data_transform_factory.py::test_final_data_transform_factory_default[0] !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!! 15 passed, 1 error in 0.67s"
+  },
+  {
+   "id": "hyperlink",
+   "kind": "package",
+   "lang": "python",
+   "excluded": "the released package fails its own tests here: /test/test_hypothesis.py::TestHypothesisStrategies::test_hostnames_ascii_nolead !!!!!!!!!!!!!!!!!!!!!!!!!! stopping after 1 failures !!!!!!!!!!!!!!!!!!!!!!!!!!! 1 failed, 24 passed, 1 warning in 6.05s"
+  },
+  {
+   "id": "python-slugify",
+   "kind": "package",
+   "lang": "python",
+   "excluded": "the released package fails its own tests here: no tests ran in 0.15s"
+  },
+  {
+   "id": "go-humanize",
+   "kind": "package",
+   "lang": "go",
+   "excluded": "no usable faults drawn"
+  },
+  {
+   "id": "go-semver",
+   "kind": "package",
+   "lang": "go",
+   "excluded": "no usable faults drawn"
+  },
+  {
+   "id": "go-version",
+   "kind": "package",
+   "lang": "go",
+   "excluded": "no usable faults drawn"
+  }
+ ],
+ "results": [
+  {
+   "id": "glob-drift",
+   "kind": "drift-multi",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "rename IndexAnyRunes",
+    "rename Insert"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 4,
+   "elapsed_s": 20.16,
+   "error": null,
+   "confidence": "high: the edit follows from the error itself",
+   "edits": [
+    "use the current name IndexAnyRunesValue for IndexAnyRunes in 3 file(s)",
+    "use InsertValue instead of Insert in 2 file(s)"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "match/any.go",
+    "match/prefix_any.go",
+    "match/suffix_any.go",
+    "syntax/ast/ast.go",
+    "syntax/ast/parser.go"
+   ],
+   "same_as_original": false,
+   "independent_rerun": true
+  },
+  {
+   "id": "mistune-1",
+   "kind": "package-single",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "NumberReplacer"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 57,
+   "elapsed_s": 85.8,
+   "error": null,
+   "confidence": "medium: found by search; no other edit that was tried satisfies the tests",
+   "edits": [
+    "line 16: constant: 3 -> 4"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "src/mistune/renderers/rst.py"
+   ],
+   "same_as_original": true,
+   "independent_rerun": true
+  },
+  {
+   "id": "mistune-drift",
+   "kind": "drift-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "rename striptags",
+    "rename parse_link_href"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 35,
+   "elapsed_s": 150.02,
+   "error": "time budget used after 35 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "mistune-m1",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "AddNot",
+    "ZeroIterationForLoop"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 99,
+   "elapsed_s": 151.43,
+   "error": "time budget used after 99 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [
+    "line 106: boolean: and -> or"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": [],
+   "partial": 4
+  },
+  {
+   "id": "mistune-m2",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "AddNot",
+    "AddNot"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 27,
+   "elapsed_s": 46.86,
+   "error": null,
+   "confidence": "medium: found by search; it needed 2 edits, and other combinations were not enumerated",
+   "edits": [
+    "line 13: remove 'not': not parent -> parent",
+    "line 19: boolean: and -> or"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "src/mistune/plugins/spoiler.py",
+    "src/mistune/renderers/_list.py"
+   ],
+   "same_as_original": false,
+   "independent_rerun": true
+  },
+  {
+   "id": "mistune-m3",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceFalseWithTrue",
+    "AddNot"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 50,
+   "elapsed_s": 152.73,
+   "error": "time budget used after 50 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [
+    "line 108: constant: True -> False"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": [],
+   "partial": 16
+  },
+  {
+   "id": "pathspec-1",
+   "kind": "package-single",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceOrWithAnd"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 1,
+   "elapsed_s": 2.35,
+   "error": null,
+   "confidence": "low: 4 other edit(s) also satisfy these tests, so the tests do not decide between them; review the intent",
+   "edits": [
+    "line 99: boolean: and -> or"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "pathspec/gitignore.py"
+   ],
+   "same_as_original": false,
+   "independent_rerun": true
+  },
+  {
+   "id": "pathspec-m1",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "NumberReplacer",
+    "AddNot"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 6,
+   "elapsed_s": 4.51,
+   "error": null,
+   "confidence": "medium: found by search; it needed 2 edits, and other combinations were not enumerated",
+   "edits": [
+    "line 183: remove 'not': not is_dir_pattern -> is_dir_pattern",
+    "line 445: constant: 2 -> 1"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "pathspec/patterns/gitwildmatch.py",
+    "pathspec/util.py"
+   ],
+   "same_as_original": true,
+   "independent_rerun": true
+  },
+  {
+   "id": "pathspec-m2",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "NumberReplacer",
+    "AddNot"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 336,
+   "elapsed_s": 34.99,
+   "error": null,
+   "confidence": "medium: found by search; it needed 2 edits, and other combinations were not enumerated",
+   "edits": [
+    "line 334: remove 'not': not not entry.is_dir(follow_links) -> not entry.is_dir(follow_links)",
+    "line 117: constant: 2 -> 1"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "pathspec/patterns/gitwildmatch.py",
+    "pathspec/util.py"
+   ],
+   "same_as_original": true,
+   "independent_rerun": true
+  },
+  {
+   "id": "pathspec-m3",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceTrueWithFalse",
+    "ZeroIterationForLoop"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 400,
+   "elapsed_s": 62.09,
+   "error": "candidate limit reached after 400 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [
+    "line 274: constant: False -> True"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": [],
+   "partial": 6
+  },
+  {
+   "id": "rfc3986-1",
+   "kind": "package-single",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceOrWithAnd"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 40,
+   "elapsed_s": 151.27,
+   "error": "time budget used after 40 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "rfc3986-drift",
+   "kind": "drift-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "rename valid_ipv4_host_address",
+    "rename to_bytes"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 17,
+   "elapsed_s": 150.72,
+   "error": "time budget used after 17 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [
+    "use the current name to_bytes_value for to_bytes",
+    "use the current name valid_ipv4_host_address_value for valid_ipv4_host_address"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": [],
+   "partial": 20
+  },
+  {
+   "id": "rfc3986-m1",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "AddNot",
+    "AddNot"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 6,
+   "elapsed_s": 150.65,
+   "error": "time budget used after 6 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "rfc3986-m2",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "NumberReplacer",
+    "NumberReplacer"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 36,
+   "elapsed_s": 80.17,
+   "error": null,
+   "confidence": "medium: found by search; it needed 2 edits, and other combinations were not enumerated",
+   "edits": [
+    "line 62: constant: 5 -> 4",
+    "line 441: constant: 0 -> 1"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "src/rfc3986/normalizers.py",
+    "src/rfc3986/parseresult.py"
+   ],
+   "same_as_original": true,
+   "independent_rerun": true
+  },
+  {
+   "id": "rfc3986-m3",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "NumberReplacer",
+    "ReplaceFalseWithTrue"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 40,
+   "elapsed_s": 150.74,
+   "error": "time budget used after 40 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "semver-1",
+   "kind": "package-single",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "RemoveDecorator"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 61,
+   "elapsed_s": 151.44,
+   "error": "time budget used after 61 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "semver-m1",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceAndWithOr",
+    "ZeroIterationForLoop"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 56,
+   "elapsed_s": 151.87,
+   "error": "time budget used after 56 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [
+    "line 515: drop condition: isinstance(index, slice) or (index.start is not None and ind -> (index.start is not None and i"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": [],
+   "partial": 20
+  },
+  {
+   "id": "semver-m2",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "NumberReplacer",
+    "RemoveDecorator"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 98,
+   "elapsed_s": 150.6,
+   "error": "time budget used after 98 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [
+    "line 261: constant: 2 -> 1"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": [],
+   "partial": 20
+  },
+  {
+   "id": "sqlparse-1",
+   "kind": "package-single",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceTrueWithFalse"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 20,
+   "elapsed_s": 75.57,
+   "error": null,
+   "confidence": "medium: found by search; no other edit that was tried satisfies the tests",
+   "edits": [
+    "line 232: constant: False -> True"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "sqlparse/filters/reindent.py"
+   ],
+   "same_as_original": true,
+   "independent_rerun": true
+  },
+  {
+   "id": "sqlparse-drift",
+   "kind": "drift-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "rename offset",
+    "rename validate_options"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 48,
+   "elapsed_s": 141.15,
+   "error": null,
+   "confidence": "high: the edit follows from the error itself",
+   "edits": [
+    "use the current name offset_value for offset in 2 file(s)",
+    "use AlignedIndentFilter.offset_value instead of offset everywhere",
+    "restore the name validate_options (now validate_options_value)"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "sqlparse/filters/aligned_indent.py",
+    "sqlparse/filters/reindent.py",
+    "sqlparse/formatter.py",
+    "sqlparse/utils.py"
+   ],
+   "same_as_original": false,
+   "independent_rerun": true
+  },
+  {
+   "id": "sqlparse-m1",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceAndWithOr",
+    "ReplaceFalseWithTrue"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 5,
+   "elapsed_s": 76.72,
+   "error": null,
+   "confidence": "medium: found by search; it needed 2 edits, and other combinations were not enumerated",
+   "edits": [
+    "line 182: constant: True -> False",
+    "line 136: boolean: or -> and"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "sqlparse/cli.py",
+    "sqlparse/filters/others.py"
+   ],
+   "same_as_original": true,
+   "independent_rerun": true
+  },
+  {
+   "id": "sqlparse-m2",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceOrWithAnd",
+    "AddNot"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 64,
+   "elapsed_s": 157.74,
+   "error": "time budget used after 64 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [
+    "line 36: remove 'not': not len(self.tokens) > 2 -> len(self.tokens) > 2"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": [],
+   "partial": 7
+  },
+  {
+   "id": "sqlparse-m3",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceAndWithOr",
+    "NumberReplacer"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 32,
+   "elapsed_s": 160.82,
+   "error": "time budget used after 32 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "tomlkit-1",
+   "kind": "package-single",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceAndWithOr"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 14,
+   "elapsed_s": 155.1,
+   "error": "time budget used after 14 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "tomlkit-drift",
+   "kind": "drift-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "rename wrap_method",
+    "rename merge_dicts"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 90,
+   "elapsed_s": 150.96,
+   "error": "time budget used after 90 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "tomlkit-m1",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ZeroIterationForLoop",
+    "ReplaceTrueWithFalse"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 32,
+   "elapsed_s": 155.52,
+   "error": "time budget used after 32 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "tomlkit-m2",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceOrWithAnd",
+    "ReplaceFalseWithTrue"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 12,
+   "elapsed_s": 151.42,
+   "error": "time budget used after 12 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [
+    "line 599: constant: True -> False"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": [],
+   "partial": 20
+  },
+  {
+   "id": "tomlkit-m3",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceAndWithOr",
+    "NumberReplacer"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 22,
+   "elapsed_s": 162.04,
+   "error": "time budget used after 22 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [
+    "line 1400: boolean: or -> and"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": [],
+   "partial": 2
+  },
+  {
+   "id": "voluptuous-1",
+   "kind": "package-single",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceOrWithAnd"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 2,
+   "elapsed_s": 39.28,
+   "error": null,
+   "confidence": "low: 1 other edit(s) also satisfy these tests, so the tests do not decide between them; review the intent",
+   "edits": [
+    "line 1232: boolean: and -> or"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "voluptuous/schema_builder.py"
+   ],
+   "same_as_original": true,
+   "independent_rerun": true
+  },
+  {
+   "id": "voluptuous-m1",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "AddNot",
+    "ReplaceOrWithAnd"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 11,
+   "elapsed_s": 84.63,
+   "error": null,
+   "confidence": "medium: found by search; it needed 2 edits, and other combinations were not enumerated",
+   "edits": [
+    "line 33: boolean: and -> or",
+    "line 362: remove 'not': not remove_key -> remove_key"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "voluptuous/error.py",
+    "voluptuous/schema_builder.py"
+   ],
+   "same_as_original": true,
+   "independent_rerun": true
+  },
+  {
+   "id": "voluptuous-m2",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "ReplaceContinueWithBreak",
+    "NumberReplacer"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 32,
+   "elapsed_s": 42.09,
+   "error": null,
+   "confidence": "medium: found by search; it needed 2 edits, and other combinations were not enumerated",
+   "edits": [
+    "line 136: constant: 0 -> 1",
+    "line 336: jump: continue -> break"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "voluptuous/schema_builder.py",
+    "voluptuous/validators.py"
+   ],
+   "same_as_original": false,
+   "independent_rerun": true
+  },
+  {
+   "id": "voluptuous-m3",
+   "kind": "package-multi",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "AddNot",
+    "ZeroIterationForLoop"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 37,
+   "elapsed_s": 153.81,
+   "error": "time budget used after 37 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "wcwidth-1",
+   "kind": "package-single",
+   "lang": "python",
+   "split": "held-out",
+   "faults": [
+    "AddNot"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 39,
+   "elapsed_s": 168.24,
+   "error": null,
+   "confidence": "medium: found by search; no other edit that was tried satisfies the tests",
+   "edits": [
+    "line 266: remove 'not': not _return_str -> _return_str"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "wcwidth/wcwidth.py"
+   ],
+   "same_as_original": true,
+   "independent_rerun": true
+  }
+ ]
+}

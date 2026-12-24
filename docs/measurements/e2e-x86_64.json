@@ -1,0 +1,15 @@
+{
+  "host": "x86_64",
+  "date": "2026-12-16",
+  "steps": {
+    "world.verify_credentials": 1.33,
+    "world.run": 4.03,
+    "observe.world_healthy": 5.76
+  },
+  "deploy_total_s": 18.5,
+  "detect_revoked_credential_s": 47.4,
+  "detect_and_restart_hung_s": 80.4,
+  "hung_to_recovered_s": 87.0,
+  "audit_records": 4,
+  "objective_deploy_total_s": 27.9
+}

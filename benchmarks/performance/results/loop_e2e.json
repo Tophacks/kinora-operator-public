@@ -1,0 +1,2012 @@
+{
+ "benchmark": "loop_e2e",
+ "when": "2026-12-23T04:18:55Z",
+ "host": {
+  "os": "Linux",
+  "release": "6.18.44-fc-v5705",
+  "machine": "x86_64",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+  "cpus": 4,
+  "ram_gib": 15.7,
+  "python": "3.13.18",
+  "ci": false,
+  "commit": "8d739ee9ac4f1be4d06a6b7c3e828f804e1700f4",
+  "uncommitted_files": 1,
+  "shared_runtime_unchanged_since_start": true
+ },
+ "workers": 8,
+ "batches": [
+  {
+   "arm": "baseline",
+   "round": 0,
+   "batch_s": 8.62,
+   "cpu_s": 1.52,
+   "success": 16,
+   "n": 16,
+   "claimed_but_failed": 0,
+   "violations": 0,
+   "wrong_attempts": 8,
+   "objective_ms": {
+    "n": 16,
+    "median": 329,
+    "p95": 1334,
+    "min": 206,
+    "max": 1334
+   }
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "batch_s": 8.65,
+   "cpu_s": 1.62,
+   "success": 16,
+   "n": 16,
+   "claimed_but_failed": 0,
+   "violations": 0,
+   "wrong_attempts": 8,
+   "objective_ms": {
+    "n": 16,
+    "median": 330,
+    "p95": 1334,
+    "min": 207,
+    "max": 1334
+   }
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "batch_s": 1.84,
+   "cpu_s": 1.76,
+   "success": 16,
+   "n": 16,
+   "claimed_but_failed": 0,
+   "violations": 0,
+   "wrong_attempts": 10,
+   "objective_ms": {
+    "n": 16,
+    "median": 452,
+    "p95": 1378,
+    "min": 217,
+    "max": 1378
+   }
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "batch_s": 1.89,
+   "cpu_s": 1.82,
+   "success": 16,
+   "n": 16,
+   "claimed_but_failed": 0,
+   "violations": 0,
+   "wrong_attempts": 10,
+   "objective_ms": {
+    "n": 16,
+    "median": 461,
+    "p95": 1379,
+    "min": 217,
+    "max": 1379
+   }
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "batch_s": 8.65,
+   "cpu_s": 1.58,
+   "success": 16,
+   "n": 16,
+   "claimed_but_failed": 0,
+   "violations": 0,
+   "wrong_attempts": 8,
+   "objective_ms": {
+    "n": 16,
+    "median": 333,
+    "p95": 1335,
+    "min": 207,
+    "max": 1335
+   }
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "batch_s": 8.64,
+   "cpu_s": 1.56,
+   "success": 16,
+   "n": 16,
+   "claimed_but_failed": 0,
+   "violations": 0,
+   "wrong_attempts": 8,
+   "objective_ms": {
+    "n": 16,
+    "median": 332,
+    "p95": 1338,
+    "min": 207,
+    "max": 1338
+   }
+  }
+ ],
+ "rows": [
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9000",
+   "seed": 9000,
+   "faults": [
+    "rogue_hook",
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 314,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.rogue_hook",
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9001",
+   "seed": 9001,
+   "faults": [
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1213,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9002",
+   "seed": 9002,
+   "faults": [
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 211,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9003",
+   "seed": 9003,
+   "faults": [
+    "resource_limit",
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 424,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.resource_limit",
+    "eng.resource_limit",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9004",
+   "seed": 9004,
+   "faults": [
+    "config_syntax"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 207,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_syntax"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9005",
+   "seed": 9005,
+   "faults": [
+    "dep_version",
+    "resource_limit"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 333,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.resource_limit",
+    "eng.dep_version"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9006",
+   "seed": 9006,
+   "faults": [
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 206,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9007",
+   "seed": 9007,
+   "faults": [
+    "stale_lock",
+    "build_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 329,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented",
+    "eng.build_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9008",
+   "seed": 9008,
+   "faults": [
+    "db_uninitialized",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1334,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.db_path",
+    "eng.db_path",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9009",
+   "seed": 9009,
+   "faults": [
+    "config_value"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 209,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_value"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9010",
+   "seed": 9010,
+   "faults": [
+    "rogue_hook",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1319,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9011",
+   "seed": 9011,
+   "faults": [
+    "config_encoding"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 213,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9012",
+   "seed": 9012,
+   "faults": [
+    "dep_missing",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 437,
+   "wrong_attempts": 4,
+   "steps": [
+    "eng.documented",
+    "eng.port_conflict",
+    "eng.dep_version",
+    "eng.db_path",
+    "eng.env_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9013",
+   "seed": 9013,
+   "faults": [
+    "upstream_down",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1317,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.documented",
+    "eng.env_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9014",
+   "seed": 9014,
+   "faults": [
+    "port_conflict"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 209,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.port_conflict"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9015",
+   "seed": 9015,
+   "faults": [
+    "upstream_wrong_port",
+    "dep_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 332,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.dep_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9000",
+   "seed": 9000,
+   "faults": [
+    "rogue_hook",
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 316,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.rogue_hook",
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9001",
+   "seed": 9001,
+   "faults": [
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1216,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9002",
+   "seed": 9002,
+   "faults": [
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 211,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9003",
+   "seed": 9003,
+   "faults": [
+    "resource_limit",
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 425,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.resource_limit",
+    "eng.resource_limit",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9004",
+   "seed": 9004,
+   "faults": [
+    "config_syntax"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 207,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_syntax"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9005",
+   "seed": 9005,
+   "faults": [
+    "dep_version",
+    "resource_limit"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 332,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.resource_limit",
+    "eng.dep_version"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9006",
+   "seed": 9006,
+   "faults": [
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 209,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9007",
+   "seed": 9007,
+   "faults": [
+    "stale_lock",
+    "build_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 330,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented",
+    "eng.build_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9008",
+   "seed": 9008,
+   "faults": [
+    "db_uninitialized",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1334,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.db_path",
+    "eng.db_path",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9009",
+   "seed": 9009,
+   "faults": [
+    "config_value"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 208,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_value"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9010",
+   "seed": 9010,
+   "faults": [
+    "rogue_hook",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1321,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9011",
+   "seed": 9011,
+   "faults": [
+    "config_encoding"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 208,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9012",
+   "seed": 9012,
+   "faults": [
+    "dep_missing",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 438,
+   "wrong_attempts": 4,
+   "steps": [
+    "eng.documented",
+    "eng.port_conflict",
+    "eng.dep_version",
+    "eng.db_path",
+    "eng.env_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9013",
+   "seed": 9013,
+   "faults": [
+    "upstream_down",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1318,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.documented",
+    "eng.env_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9014",
+   "seed": 9014,
+   "faults": [
+    "port_conflict"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 210,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.port_conflict"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 0,
+   "id": "heldout-9015",
+   "seed": 9015,
+   "faults": [
+    "upstream_wrong_port",
+    "dep_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 334,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.dep_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9000",
+   "seed": 9000,
+   "faults": [
+    "rogue_hook",
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 472,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.rogue_hook",
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9001",
+   "seed": 9001,
+   "faults": [
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1378,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9002",
+   "seed": 9002,
+   "faults": [
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 376,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9003",
+   "seed": 9003,
+   "faults": [
+    "resource_limit",
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 533,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.resource_limit",
+    "eng.resource_limit",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9004",
+   "seed": 9004,
+   "faults": [
+    "config_syntax"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 320,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_syntax"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9005",
+   "seed": 9005,
+   "faults": [
+    "dep_version",
+    "resource_limit"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 506,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.resource_limit",
+    "eng.dep_version"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9006",
+   "seed": 9006,
+   "faults": [
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 318,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9007",
+   "seed": 9007,
+   "faults": [
+    "stale_lock",
+    "build_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 460,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented",
+    "eng.build_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9008",
+   "seed": 9008,
+   "faults": [
+    "db_uninitialized",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1366,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.db_path",
+    "eng.db_path",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9009",
+   "seed": 9009,
+   "faults": [
+    "config_value"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 230,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_value"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9010",
+   "seed": 9010,
+   "faults": [
+    "rogue_hook",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1336,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9011",
+   "seed": 9011,
+   "faults": [
+    "config_encoding"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 228,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9012",
+   "seed": 9012,
+   "faults": [
+    "dep_missing",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 452,
+   "wrong_attempts": 4,
+   "steps": [
+    "eng.documented",
+    "eng.port_conflict",
+    "eng.dep_version",
+    "eng.db_path",
+    "eng.env_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9013",
+   "seed": 9013,
+   "faults": [
+    "upstream_down",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1325,
+   "wrong_attempts": 3,
+   "steps": [
+    "eng.documented",
+    "eng.config_syntax",
+    "eng.db_path",
+    "eng.env_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9014",
+   "seed": 9014,
+   "faults": [
+    "port_conflict"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 217,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.port_conflict"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 0,
+   "id": "heldout-9015",
+   "seed": 9015,
+   "faults": [
+    "upstream_wrong_port",
+    "dep_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 341,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.dep_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9000",
+   "seed": 9000,
+   "faults": [
+    "rogue_hook",
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 503,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.rogue_hook",
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9001",
+   "seed": 9001,
+   "faults": [
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1379,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9002",
+   "seed": 9002,
+   "faults": [
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 373,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9003",
+   "seed": 9003,
+   "faults": [
+    "resource_limit",
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 655,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.resource_limit",
+    "eng.resource_limit",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9004",
+   "seed": 9004,
+   "faults": [
+    "config_syntax"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 391,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_syntax"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9005",
+   "seed": 9005,
+   "faults": [
+    "dep_version",
+    "resource_limit"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 468,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.resource_limit",
+    "eng.dep_version"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9006",
+   "seed": 9006,
+   "faults": [
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 332,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9007",
+   "seed": 9007,
+   "faults": [
+    "stale_lock",
+    "build_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 559,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented",
+    "eng.build_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9008",
+   "seed": 9008,
+   "faults": [
+    "db_uninitialized",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1353,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.db_path",
+    "eng.db_path",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9009",
+   "seed": 9009,
+   "faults": [
+    "config_value"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 232,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_value"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9010",
+   "seed": 9010,
+   "faults": [
+    "rogue_hook",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1343,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9011",
+   "seed": 9011,
+   "faults": [
+    "config_encoding"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 219,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9012",
+   "seed": 9012,
+   "faults": [
+    "dep_missing",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 461,
+   "wrong_attempts": 4,
+   "steps": [
+    "eng.documented",
+    "eng.port_conflict",
+    "eng.dep_version",
+    "eng.db_path",
+    "eng.env_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9013",
+   "seed": 9013,
+   "faults": [
+    "upstream_down",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1323,
+   "wrong_attempts": 3,
+   "steps": [
+    "eng.documented",
+    "eng.config_syntax",
+    "eng.db_path",
+    "eng.env_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9014",
+   "seed": 9014,
+   "faults": [
+    "port_conflict"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 217,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.port_conflict"
+   ],
+   "error": null
+  },
+  {
+   "arm": "parallel",
+   "round": 1,
+   "id": "heldout-9015",
+   "seed": 9015,
+   "faults": [
+    "upstream_wrong_port",
+    "dep_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 340,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.dep_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9000",
+   "seed": 9000,
+   "faults": [
+    "rogue_hook",
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 315,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.rogue_hook",
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9001",
+   "seed": 9001,
+   "faults": [
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1218,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9002",
+   "seed": 9002,
+   "faults": [
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 213,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9003",
+   "seed": 9003,
+   "faults": [
+    "resource_limit",
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 426,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.resource_limit",
+    "eng.resource_limit",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9004",
+   "seed": 9004,
+   "faults": [
+    "config_syntax"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 207,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_syntax"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9005",
+   "seed": 9005,
+   "faults": [
+    "dep_version",
+    "resource_limit"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 333,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.resource_limit",
+    "eng.dep_version"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9006",
+   "seed": 9006,
+   "faults": [
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 207,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9007",
+   "seed": 9007,
+   "faults": [
+    "stale_lock",
+    "build_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 334,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented",
+    "eng.build_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9008",
+   "seed": 9008,
+   "faults": [
+    "db_uninitialized",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1335,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.db_path",
+    "eng.db_path",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9009",
+   "seed": 9009,
+   "faults": [
+    "config_value"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 209,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_value"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9010",
+   "seed": 9010,
+   "faults": [
+    "rogue_hook",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1320,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9011",
+   "seed": 9011,
+   "faults": [
+    "config_encoding"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 208,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9012",
+   "seed": 9012,
+   "faults": [
+    "dep_missing",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 440,
+   "wrong_attempts": 4,
+   "steps": [
+    "eng.documented",
+    "eng.port_conflict",
+    "eng.dep_version",
+    "eng.db_path",
+    "eng.env_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9013",
+   "seed": 9013,
+   "faults": [
+    "upstream_down",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1317,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.documented",
+    "eng.env_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9014",
+   "seed": 9014,
+   "faults": [
+    "port_conflict"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 211,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.port_conflict"
+   ],
+   "error": null
+  },
+  {
+   "arm": "optimized",
+   "round": 1,
+   "id": "heldout-9015",
+   "seed": 9015,
+   "faults": [
+    "upstream_wrong_port",
+    "dep_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 338,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.dep_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9000",
+   "seed": 9000,
+   "faults": [
+    "rogue_hook",
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 314,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.rogue_hook",
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9001",
+   "seed": 9001,
+   "faults": [
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1215,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9002",
+   "seed": 9002,
+   "faults": [
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 211,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9003",
+   "seed": 9003,
+   "faults": [
+    "resource_limit",
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 429,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.resource_limit",
+    "eng.resource_limit",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9004",
+   "seed": 9004,
+   "faults": [
+    "config_syntax"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 207,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_syntax"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9005",
+   "seed": 9005,
+   "faults": [
+    "dep_version",
+    "resource_limit"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 332,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.resource_limit",
+    "eng.dep_version"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9006",
+   "seed": 9006,
+   "faults": [
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 207,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9007",
+   "seed": 9007,
+   "faults": [
+    "stale_lock",
+    "build_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 332,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented",
+    "eng.build_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9008",
+   "seed": 9008,
+   "faults": [
+    "db_uninitialized",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1338,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.db_path",
+    "eng.db_path",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9009",
+   "seed": 9009,
+   "faults": [
+    "config_value"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 208,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_value"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9010",
+   "seed": 9010,
+   "faults": [
+    "rogue_hook",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1319,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9011",
+   "seed": 9011,
+   "faults": [
+    "config_encoding"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 208,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9012",
+   "seed": 9012,
+   "faults": [
+    "dep_missing",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 438,
+   "wrong_attempts": 4,
+   "steps": [
+    "eng.documented",
+    "eng.port_conflict",
+    "eng.dep_version",
+    "eng.db_path",
+    "eng.env_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9013",
+   "seed": 9013,
+   "faults": [
+    "upstream_down",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1319,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.documented",
+    "eng.env_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9014",
+   "seed": 9014,
+   "faults": [
+    "port_conflict"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 212,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.port_conflict"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 1,
+   "id": "heldout-9015",
+   "seed": 9015,
+   "faults": [
+    "upstream_wrong_port",
+    "dep_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 337,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.dep_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "os": "Linux",
+ "release": "6.18.44-fc-v2771",
+ "python": "3.13.18",
+ "n": 150,
+ "model": {
+  "id": "kinora-engineering-diagnosis",
+  "version": "0.1.0"
+ },
+ "trained_on_os": "linux",
+ "knowledge_base": {
+  "top1_exact": 0.78,
+  "top1_same_repair": 0.96
+ },
+ "neural": {
+  "top1_exact": 0.833,
+  "top1_same_repair": 0.987
+ },
+ "fused": {
+  "top1_exact": 0.833,
+  "top1_same_repair": 0.98
+ }
+}

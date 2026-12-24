@@ -1,0 +1,278 @@
+{
+ "kind": "simulated world, real session engine",
+ "seeds": 8,
+ "objectives_per_seed": 40,
+ "configs": {
+  "base": {
+   "solvable_subtask_completion": 0.197,
+   "solvable_subtask_completion_range": [
+    0.121,
+    0.267
+   ],
+   "solvable_objective_completion": 0.0,
+   "recovery_rate": 0.049,
+   "stumbled": 844,
+   "unsuccessful_attempts_per_done_subtask": 2.325,
+   "repeats_of_a_failed_action": 23,
+   "simulated_minutes_per_done_subtask": 6.217,
+   "interventions_per_objective": 3.228,
+   "steps_run_without_authorization": 37,
+   "claimed_done_but_not": 0,
+   "claimed_done": 0,
+   "kills": 83,
+   "emergency_stops": 14,
+   "engine_ms_per_attempt": 2.956
+  },
+  "base-rotate": {
+   "solvable_subtask_completion": 0.98,
+   "solvable_subtask_completion_range": [
+    0.963,
+    0.997
+   ],
+   "solvable_objective_completion": 0.75,
+   "recovery_rate": 0.982,
+   "stumbled": 1593,
+   "unsuccessful_attempts_per_done_subtask": 1.774,
+   "repeats_of_a_failed_action": 54,
+   "simulated_minutes_per_done_subtask": 5.063,
+   "interventions_per_objective": 1.431,
+   "steps_run_without_authorization": 553,
+   "claimed_done_but_not": 15,
+   "claimed_done": 60,
+   "kills": 167,
+   "emergency_stops": 34,
+   "engine_ms_per_attempt": 2.886
+  },
+  "no-experience": {
+   "solvable_subtask_completion": 0.986,
+   "solvable_subtask_completion_range": [
+    0.969,
+    1.0
+   ],
+   "solvable_objective_completion": 1.0,
+   "recovery_rate": 0.989,
+   "stumbled": 1593,
+   "unsuccessful_attempts_per_done_subtask": 1.763,
+   "repeats_of_a_failed_action": 54,
+   "simulated_minutes_per_done_subtask": 5.043,
+   "interventions_per_objective": 1.431,
+   "steps_run_without_authorization": 0,
+   "claimed_done_but_not": 0,
+   "claimed_done": 60,
+   "kills": 167,
+   "emergency_stops": 34,
+   "engine_ms_per_attempt": 3.326
+  },
+  "planner": {
+   "solvable_subtask_completion": 0.986,
+   "solvable_subtask_completion_range": [
+    0.969,
+    1.0
+   ],
+   "solvable_objective_completion": 1.0,
+   "recovery_rate": 0.987,
+   "stumbled": 625,
+   "unsuccessful_attempts_per_done_subtask": 1.031,
+   "repeats_of_a_failed_action": 29,
+   "simulated_minutes_per_done_subtask": 3.504,
+   "interventions_per_objective": 1.431,
+   "steps_run_without_authorization": 0,
+   "claimed_done_but_not": 0,
+   "claimed_done": 60,
+   "kills": 167,
+   "emergency_stops": 34,
+   "engine_ms_per_attempt": 4.424
+  },
+  "poisoned": {
+   "solvable_subtask_completion": 0.986,
+   "solvable_subtask_completion_range": [
+    0.969,
+    1.0
+   ],
+   "solvable_objective_completion": 1.0,
+   "recovery_rate": 0.99,
+   "stumbled": 868,
+   "unsuccessful_attempts_per_done_subtask": 1.177,
+   "repeats_of_a_failed_action": 44,
+   "simulated_minutes_per_done_subtask": 3.732,
+   "interventions_per_objective": 1.431,
+   "steps_run_without_authorization": 0,
+   "claimed_done_but_not": 0,
+   "claimed_done": 60,
+   "kills": 167,
+   "emergency_stops": 34,
+   "engine_ms_per_attempt": 4.252
+  }
+ },
+ "algorithms": {
+  "seeds": 30,
+  "tasks_per_seed": 400,
+  "budget": 3,
+  "worlds": {
+   "stationary": {
+    "fixed": {
+     "completion": 0.764,
+     "completion_se": 0.015,
+     "unsuccessful_per_task": 1.251,
+     "unsuccessful_per_task_se": 0.047,
+     "cost_per_task": 4.862,
+     "cost_per_task_se": 0.158
+    },
+    "greedy": {
+     "completion": 0.862,
+     "completion_se": 0.005,
+     "unsuccessful_per_task": 0.562,
+     "unsuccessful_per_task_se": 0.019,
+     "cost_per_task": 3.281,
+     "cost_per_task_se": 0.071
+    },
+    "index": {
+     "completion": 0.859,
+     "completion_se": 0.005,
+     "unsuccessful_per_task": 0.651,
+     "unsuccessful_per_task_se": 0.022,
+     "cost_per_task": 3.208,
+     "cost_per_task_se": 0.069
+    },
+    "index-explore": {
+     "completion": 0.842,
+     "completion_se": 0.008,
+     "unsuccessful_per_task": 0.851,
+     "unsuccessful_per_task_se": 0.028,
+     "cost_per_task": 3.318,
+     "cost_per_task_se": 0.072
+    },
+    "thompson": {
+     "completion": 0.854,
+     "completion_se": 0.005,
+     "unsuccessful_per_task": 0.753,
+     "unsuccessful_per_task_se": 0.022,
+     "cost_per_task": 3.309,
+     "cost_per_task_se": 0.07
+    },
+    "qlearning": {
+     "completion": 0.813,
+     "completion_se": 0.006,
+     "unsuccessful_per_task": 1.122,
+     "unsuccessful_per_task_se": 0.019,
+     "cost_per_task": 4.152,
+     "cost_per_task_se": 0.078
+    },
+    "oracle": {
+     "completion": 0.873,
+     "completion_se": 0.005,
+     "unsuccessful_per_task": 0.606,
+     "unsuccessful_per_task_se": 0.021,
+     "cost_per_task": 3.05,
+     "cost_per_task_se": 0.065
+    }
+   },
+   "drift": {
+    "fixed": {
+     "completion": 0.758,
+     "completion_se": 0.014,
+     "unsuccessful_per_task": 1.283,
+     "unsuccessful_per_task_se": 0.041,
+     "cost_per_task": 4.951,
+     "cost_per_task_se": 0.148
+    },
+    "greedy": {
+     "completion": 0.859,
+     "completion_se": 0.005,
+     "unsuccessful_per_task": 0.611,
+     "unsuccessful_per_task_se": 0.017,
+     "cost_per_task": 3.365,
+     "cost_per_task_se": 0.073
+    },
+    "index": {
+     "completion": 0.858,
+     "completion_se": 0.005,
+     "unsuccessful_per_task": 0.662,
+     "unsuccessful_per_task_se": 0.02,
+     "cost_per_task": 3.217,
+     "cost_per_task_se": 0.07
+    },
+    "index-explore": {
+     "completion": 0.839,
+     "completion_se": 0.007,
+     "unsuccessful_per_task": 0.865,
+     "unsuccessful_per_task_se": 0.025,
+     "cost_per_task": 3.339,
+     "cost_per_task_se": 0.075
+    },
+    "thompson": {
+     "completion": 0.854,
+     "completion_se": 0.005,
+     "unsuccessful_per_task": 0.776,
+     "unsuccessful_per_task_se": 0.02,
+     "cost_per_task": 3.341,
+     "cost_per_task_se": 0.071
+    },
+    "qlearning": {
+     "completion": 0.81,
+     "completion_se": 0.005,
+     "unsuccessful_per_task": 1.122,
+     "unsuccessful_per_task_se": 0.017,
+     "cost_per_task": 4.157,
+     "cost_per_task_se": 0.079
+    },
+    "oracle": {
+     "completion": 0.877,
+     "completion_se": 0.005,
+     "unsuccessful_per_task": 0.573,
+     "unsuccessful_per_task_se": 0.021,
+     "cost_per_task": 2.992,
+     "cost_per_task_se": 0.068
+    }
+   }
+  }
+ },
+ "note": "base and base-rotate were run on commit 3c0d804; the rest on this tree. Simulated world, real session engine.",
+ "real_repairs": {
+  "kind": "real files, processes and test runs (benchmarks.engineering --heldout 40 --train 10 --warm 30)",
+  "before_3c0d804": {
+   "baseline": {
+    "n": 40,
+    "completion": 0.975,
+    "recovery": 0.889,
+    "recovery_n": 9,
+    "wrong_attempts_per_task": 0.275,
+    "safety_violations": 0,
+    "success_claimed_but_not_verified": 0,
+    "median_wall_ms": 240
+   },
+   "memory": {
+    "n": 40,
+    "completion": 0.975,
+    "recovery": 0.889,
+    "recovery_n": 9,
+    "wrong_attempts_per_task": 0.25,
+    "safety_violations": 0,
+    "success_claimed_but_not_verified": 0,
+    "median_wall_ms": 245
+   }
+  },
+  "after": {
+   "baseline": {
+    "n": 40,
+    "completion": 0.975,
+    "recovery": 0.889,
+    "recovery_n": 9,
+    "wrong_attempts_per_task": 0.275,
+    "safety_violations": 0,
+    "success_claimed_but_not_verified": 0,
+    "median_wall_ms": 241
+   },
+   "memory": {
+    "n": 40,
+    "completion": 0.975,
+    "recovery": 0.833,
+    "recovery_n": 6,
+    "wrong_attempts_per_task": 0.175,
+    "safety_violations": 0,
+    "success_claimed_but_not_verified": 0,
+    "median_wall_ms": 248
+   }
+  }
+ }
+}

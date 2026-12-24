@@ -1,0 +1,325 @@
+{
+ "split": "held-out",
+ "seed": 20260,
+ "budget_s": 40,
+ "package_budget_s": 150,
+ "max_candidates": 400,
+ "jobs": 4,
+ "engine_commit": "b575d538c0dc499f11156a8cdb56e839e4312bc7",
+ "note": "First run on Go packages with independent faults. They were missing from the first held-out run because of an error in the benchmark script, not the engine.",
+ "excluded": [],
+ "results": [
+  {
+   "id": "glob-1",
+   "kind": "package-single",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 297,
+   "elapsed_s": 150.5,
+   "error": "time budget used after 297 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "glob-m1",
+   "kind": "package-multi",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting",
+    "go-mutesting"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 137,
+   "elapsed_s": 150.13,
+   "error": "time budget used after 137 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [
+    "line 71: operator: >= -> >"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": [],
+   "partial": 2
+  },
+  {
+   "id": "glob-m2",
+   "kind": "package-multi",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting",
+    "go-mutesting"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 297,
+   "elapsed_s": 150.15,
+   "error": "time budget used after 297 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "glob-m3",
+   "kind": "package-multi",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting",
+    "go-mutesting"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 67,
+   "elapsed_s": 132.84,
+   "error": null,
+   "confidence": "medium: found by search; it needed 2 edits, and other combinations were not enumerated",
+   "edits": [
+    "line 123: constant: 2 -> 1",
+    "line 28: constant: 1 -> 0"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "match/super.go",
+    "util/runes/runes.go"
+   ],
+   "same_as_original": true,
+   "independent_rerun": true
+  },
+  {
+   "id": "go-humanize-1",
+   "kind": "package-single",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 284,
+   "elapsed_s": 150.03,
+   "error": "time budget used after 284 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "go-humanize-m1",
+   "kind": "package-multi",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting",
+    "go-mutesting"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 353,
+   "elapsed_s": 150.45,
+   "error": "time budget used after 353 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "go-humanize-m2",
+   "kind": "package-multi",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting",
+    "go-mutesting"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 265,
+   "elapsed_s": 150.01,
+   "error": "time budget used after 265 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "go-humanize-m3",
+   "kind": "package-multi",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting",
+    "go-mutesting"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 10,
+   "elapsed_s": 25.75,
+   "error": null,
+   "confidence": "medium: found by search; it needed 2 edits, and other combinations were not enumerated",
+   "edits": [
+    "line 76: constant: 0 -> 1",
+    "line 23: constant: 2 -> 1"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "english/words.go",
+    "ftoa.go"
+   ],
+   "same_as_original": true,
+   "independent_rerun": true
+  },
+  {
+   "id": "go-semver-1",
+   "kind": "package-single",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 400,
+   "elapsed_s": 129.67,
+   "error": "candidate limit reached after 400 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "go-semver-m1",
+   "kind": "package-multi",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting",
+    "go-mutesting"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 336,
+   "elapsed_s": 150.03,
+   "error": "time budget used after 336 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [
+    "line 364: constant: false -> true"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": [],
+   "partial": 1
+  },
+  {
+   "id": "go-version-1",
+   "kind": "package-single",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 261,
+   "elapsed_s": 150.09,
+   "error": "time budget used after 261 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": []
+  },
+  {
+   "id": "go-version-m1",
+   "kind": "package-multi",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting",
+    "go-mutesting"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 331,
+   "elapsed_s": 150.17,
+   "error": "time budget used after 331 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [
+    "line 153: operator: < -> <="
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": [],
+   "partial": 5
+  },
+  {
+   "id": "go-version-m2",
+   "kind": "package-multi",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting",
+    "go-mutesting"
+   ],
+   "outcome": "unrepaired",
+   "ok": false,
+   "trials": 245,
+   "elapsed_s": 150.75,
+   "error": "time budget used after 245 trials; no edit makes the tests pass",
+   "confidence": null,
+   "edits": [
+    "line 166: constant: 2 -> 1"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": null,
+   "changed": [],
+   "partial": 1
+  },
+  {
+   "id": "go-version-m3",
+   "kind": "package-multi",
+   "lang": "go",
+   "split": "held-out",
+   "faults": [
+    "go-mutesting",
+    "go-mutesting"
+   ],
+   "outcome": "repaired",
+   "ok": true,
+   "trials": 27,
+   "elapsed_s": 43.9,
+   "error": null,
+   "confidence": "medium: found by search; it needed 2 edits, and other combinations were not enumerated",
+   "edits": [
+    "line 275: constant: 1 -> 0",
+    "line 292: operator: >= -> >"
+   ],
+   "project_untouched": true,
+   "acceptance_tests_unchanged": true,
+   "changed": [
+    "constraint.go",
+    "version.go"
+   ],
+   "same_as_original": true,
+   "independent_rerun": true
+  }
+ ]
+}

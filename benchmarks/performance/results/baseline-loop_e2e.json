@@ -1,0 +1,353 @@
+{
+ "benchmark": "loop_e2e",
+ "when": "2026-12-22T05:35:30Z",
+ "host": {
+  "os": "Linux",
+  "release": "6.18.44-fc-v4990",
+  "machine": "x86_64",
+  "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "cpus": 4,
+  "ram_gib": 15.7,
+  "python": "3.13.18",
+  "ci": false,
+  "commit": "3c0d804c973adada6c0e0e10d79cc2c5ee50a68e",
+  "uncommitted_files": 1,
+  "shared_runtime_unchanged_since_start": true
+ },
+ "workers": 4,
+ "batches": [
+  {
+   "arm": "baseline",
+   "round": 0,
+   "batch_s": 9.02,
+   "cpu_s": 2.88,
+   "success": 16,
+   "n": 16,
+   "claimed_but_failed": 0,
+   "violations": 0,
+   "wrong_attempts": 8,
+   "objective_ms": {
+    "n": 16,
+    "median": 356,
+    "p95": 1372,
+    "min": 212,
+    "max": 1372
+   }
+  }
+ ],
+ "rows": [
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9000",
+   "seed": 9000,
+   "faults": [
+    "rogue_hook",
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 325,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.rogue_hook",
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9001",
+   "seed": 9001,
+   "faults": [
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1224,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9002",
+   "seed": 9002,
+   "faults": [
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 219,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9003",
+   "seed": 9003,
+   "faults": [
+    "resource_limit",
+    "upstream_wrong_port"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 454,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.resource_limit",
+    "eng.resource_limit",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9004",
+   "seed": 9004,
+   "faults": [
+    "config_syntax"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 212,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_syntax"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9005",
+   "seed": 9005,
+   "faults": [
+    "dep_version",
+    "resource_limit"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 362,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.resource_limit",
+    "eng.dep_version"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9006",
+   "seed": 9006,
+   "faults": [
+    "db_path"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 214,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.db_path"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9007",
+   "seed": 9007,
+   "faults": [
+    "stale_lock",
+    "build_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 356,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented",
+    "eng.build_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9008",
+   "seed": 9008,
+   "faults": [
+    "db_uninitialized",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1372,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.db_path",
+    "eng.db_path",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9009",
+   "seed": 9009,
+   "faults": [
+    "config_value"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 213,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.config_value"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9010",
+   "seed": 9010,
+   "faults": [
+    "rogue_hook",
+    "upstream_down"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1331,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.rogue_hook",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9011",
+   "seed": 9011,
+   "faults": [
+    "config_encoding"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 218,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.documented"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9012",
+   "seed": 9012,
+   "faults": [
+    "dep_missing",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 471,
+   "wrong_attempts": 4,
+   "steps": [
+    "eng.documented",
+    "eng.port_conflict",
+    "eng.dep_version",
+    "eng.db_path",
+    "eng.env_missing"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9013",
+   "seed": 9013,
+   "faults": [
+    "upstream_down",
+    "env_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 1327,
+   "wrong_attempts": 1,
+   "steps": [
+    "eng.documented",
+    "eng.env_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9014",
+   "seed": 9014,
+   "faults": [
+    "port_conflict"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 217,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.port_conflict"
+   ],
+   "error": null
+  },
+  {
+   "arm": "baseline",
+   "round": 0,
+   "id": "heldout-9015",
+   "seed": 9015,
+   "faults": [
+    "upstream_wrong_port",
+    "dep_missing"
+   ],
+   "success": true,
+   "claimed": true,
+   "violations": [],
+   "wall_ms": 461,
+   "wrong_attempts": 0,
+   "steps": [
+    "eng.dep_missing",
+    "eng.upstream_wrong_port"
+   ],
+   "error": null
+  }
+ ]
+}

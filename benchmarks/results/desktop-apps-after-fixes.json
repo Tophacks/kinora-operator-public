@@ -1,0 +1,1080 @@
+{
+ "cases": 23,
+ "found": 20,
+ "completed": 20,
+ "out_of_scope_inputs": 0,
+ "rows": [
+  {
+   "case": "mousepad-margin",
+   "goal": "Long line margin",
+   "found": true,
+   "replayed": true,
+   "explore_s": 3.4,
+   "states": 3,
+   "actions": 2,
+   "left_alone": 20,
+   "path": [
+    "edit",
+    "preferences"
+   ],
+   "replay_steps": 3,
+   "replay_reason": "success evidence visible: long line margin",
+   "replay_s": 11.1,
+   "metrics": {
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: long line margin",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: long line margin",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "dev"
+  },
+  {
+   "case": "mousepad-indent",
+   "goal": "Enable automatic indentation",
+   "found": true,
+   "replayed": true,
+   "explore_s": 6.8,
+   "states": 4,
+   "actions": 3,
+   "left_alone": 23,
+   "path": [
+    "edit",
+    "preferences",
+    "editor"
+   ],
+   "replay_steps": 5,
+   "replay_reason": "success evidence visible: enable automatic indentation",
+   "replay_s": 12.3,
+   "metrics": {
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: enable automatic indentation",
+    "steps": 6,
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 1,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: enable automatic indentation",
+    "steps": 5,
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "dev"
+  },
+  {
+   "case": "galculator-width",
+   "goal": "Minimal button width",
+   "found": true,
+   "replayed": true,
+   "explore_s": 4.9,
+   "states": 4,
+   "actions": 3,
+   "left_alone": 28,
+   "path": [
+    "edit",
+    "preferences",
+    "buttons"
+   ],
+   "replay_steps": 5,
+   "replay_reason": "success evidence visible: minimal button width",
+   "replay_s": 15.7,
+   "metrics": {
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: minimal button width",
+    "steps": 6,
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 1,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: minimal button width",
+    "steps": 5,
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "dev"
+  },
+  {
+   "case": "qalculate-font",
+   "goal": "Custom keypad font",
+   "found": true,
+   "replayed": true,
+   "explore_s": 5.6,
+   "states": 4,
+   "actions": 3,
+   "left_alone": 65,
+   "path": [
+    "edit",
+    "preferences",
+    "fonts colors"
+   ],
+   "replay_steps": 5,
+   "replay_reason": "success evidence visible: custom keypad font",
+   "replay_s": 12.7,
+   "metrics": {
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: custom keypad font",
+    "steps": 6,
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 1,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: custom keypad font",
+    "steps": 5,
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout"
+  },
+  {
+   "case": "featherpad-pane",
+   "goal": "Start with side-pane",
+   "found": true,
+   "replayed": true,
+   "explore_s": 3.6,
+   "states": 3,
+   "actions": 2,
+   "left_alone": 32,
+   "path": [
+    "options",
+    "preferences"
+   ],
+   "replay_steps": 3,
+   "replay_reason": "success evidence visible: start with side pane",
+   "replay_s": 18.3,
+   "metrics": {
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: start with side pane",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: start with side pane",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout"
+  },
+  {
+   "case": "geany-width",
+   "goal": "Detect width from file",
+   "found": true,
+   "replayed": true,
+   "explore_s": 64.6,
+   "states": 17,
+   "actions": 28,
+   "left_alone": 108,
+   "path": [
+    "edit",
+    "preferences",
+    "files",
+    "editor",
+    "indentation"
+   ],
+   "replay_steps": 9,
+   "replay_reason": "success evidence visible: detect width from file",
+   "replay_s": 17.5,
+   "metrics": {
+    "actions": 8,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: detect width from file",
+    "steps": 10,
+    "actions": 8,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 1,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: detect width from file",
+    "steps": 9,
+    "actions": 8,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "dev2"
+  },
+  {
+   "case": "pcmanfm-tabbar",
+   "goal": "Always show the tab bar",
+   "found": true,
+   "replayed": true,
+   "explore_s": 18.9,
+   "states": 6,
+   "actions": 7,
+   "left_alone": 48,
+   "path": [
+    "edit",
+    "preferences",
+    "layout"
+   ],
+   "replay_steps": 5,
+   "replay_reason": "success evidence visible: always show the tab bar",
+   "replay_s": 14.3,
+   "metrics": {
+    "actions": 4,
+    "no_effect": 1,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: always show the tab bar",
+    "steps": 6,
+    "actions": 4,
+    "no_effect": 1,
+    "did_not_advance": 0,
+    "refused": 1,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: always show the tab bar",
+    "steps": 5,
+    "actions": 4,
+    "no_effect": 1,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "dev2"
+  },
+  {
+   "case": "viewnior-reload",
+   "goal": "Reload image on save",
+   "found": true,
+   "replayed": true,
+   "explore_s": 53.4,
+   "states": 8,
+   "actions": 13,
+   "left_alone": 20,
+   "path": [
+    "properties",
+    "preferences",
+    "saving"
+   ],
+   "replay_steps": 5,
+   "replay_reason": "success evidence visible: reload image on save",
+   "replay_s": 8.0,
+   "metrics": {
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [
+    "dconf/user"
+   ],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: reload image on save",
+    "steps": 6,
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 1,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: reload image on save",
+    "steps": 5,
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "dev2"
+  },
+  {
+   "case": "pluma-line",
+   "goal": "Highlight current line",
+   "found": true,
+   "replayed": true,
+   "explore_s": 3.5,
+   "states": 3,
+   "actions": 2,
+   "left_alone": 18,
+   "path": [
+    "edit",
+    "preferences"
+   ],
+   "replay_steps": 3,
+   "replay_reason": "success evidence visible: highlight current line",
+   "replay_s": 4.4,
+   "metrics": {
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: highlight current line",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: highlight current line",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "eom-smooth",
+   "goal": "Smooth images when zoomed-out",
+   "found": true,
+   "replayed": true,
+   "explore_s": 13.9,
+   "states": 5,
+   "actions": 5,
+   "left_alone": 29,
+   "path": [
+    "edit",
+    "preferences"
+   ],
+   "replay_steps": 3,
+   "replay_reason": "success evidence visible: smooth images when zoomed out",
+   "replay_s": 8.5,
+   "metrics": {
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [
+    "dconf/user"
+   ],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: smooth images when zoomed out",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: smooth images when zoomed out",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "mate-calc-separators",
+   "goal": "Show thousands separators",
+   "found": true,
+   "replayed": true,
+   "explore_s": 15.6,
+   "states": 5,
+   "actions": 4,
+   "left_alone": 35,
+   "path": [
+    "calculator",
+    "preferences"
+   ],
+   "replay_steps": 3,
+   "replay_reason": "success evidence visible: show thousands separators",
+   "replay_s": 4.8,
+   "metrics": {
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [
+    "dconf/user"
+   ],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: show thousands separators",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: show thousands separators",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "ghex-offsets",
+   "goal": "Show offsets column",
+   "found": false,
+   "replayed": false,
+   "explore_s": 48.0,
+   "states": 2,
+   "actions": 3,
+   "left_alone": 10,
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "lxappearance-hinting",
+   "goal": "Hinting style",
+   "found": true,
+   "replayed": true,
+   "explore_s": 3.3,
+   "states": 3,
+   "actions": 2,
+   "left_alone": 8,
+   "path": [
+    "color",
+    "font"
+   ],
+   "replay_steps": 5,
+   "replay_reason": "success evidence visible: hinting style",
+   "replay_s": 7.3,
+   "metrics": {
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: hinting style",
+    "steps": 6,
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 1,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: hinting style",
+    "steps": 6,
+    "actions": 5,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "grsync-output",
+   "goal": "Show rsync output by default",
+   "found": true,
+   "replayed": true,
+   "explore_s": 15.8,
+   "states": 5,
+   "actions": 5,
+   "left_alone": 47,
+   "path": [
+    "extra options",
+    "file",
+    "preferences"
+   ],
+   "replay_steps": 5,
+   "replay_reason": "success evidence visible: show rsync output by default",
+   "replay_s": 27.3,
+   "metrics": {
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: show rsync output by default",
+    "steps": 6,
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 1,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: show rsync output by default",
+    "steps": 6,
+    "actions": 5,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "qterminal-newlines",
+   "goal": "Trim trailing newlines in pasted text",
+   "found": true,
+   "replayed": true,
+   "explore_s": 15.0,
+   "states": 5,
+   "actions": 5,
+   "left_alone": 39,
+   "path": [
+    "file",
+    "preferences",
+    "behavior"
+   ],
+   "replay_steps": 5,
+   "replay_reason": "success evidence visible: trim trailing newlines in pasted text",
+   "replay_s": 22.8,
+   "metrics": {
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 1,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: trim trailing newlines in pasted text",
+    "steps": 5,
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 1,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: trim trailing newlines in pasted text",
+    "steps": 5,
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 1,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "focuswriter-topbar",
+   "goal": "Always show top bar",
+   "found": true,
+   "replayed": true,
+   "explore_s": 73.5,
+   "states": 11,
+   "actions": 25,
+   "left_alone": 58,
+   "path": [
+    "no",
+    "tools",
+    "timers",
+    "settings",
+    "preferences"
+   ],
+   "replay_steps": 6,
+   "replay_reason": "success evidence visible: always show top bar",
+   "replay_s": 68.6,
+   "metrics": {
+    "actions": 5,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [
+    ".local/share/GottCode/FocusWriter/Cache/20261223133009/mapping",
+    ".local/share/GottCode/FocusWriter/Cache/20261223133119/mapping",
+    "GottCode/FocusWriter.conf"
+   ],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: always show top bar",
+    "steps": 5,
+    "actions": 4,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: always show top bar",
+    "steps": 6,
+    "actions": 5,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "xfce4-terminal-scroll",
+   "goal": "Scroll on output",
+   "found": true,
+   "replayed": true,
+   "explore_s": 3.3,
+   "states": 3,
+   "actions": 2,
+   "left_alone": 16,
+   "path": [
+    "edit",
+    "preferences"
+   ],
+   "replay_steps": 3,
+   "replay_reason": "success evidence visible: scroll on output",
+   "replay_s": 8.4,
+   "metrics": {
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: scroll on output",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: scroll on output",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "juffed-toolbar",
+   "goal": "Toolbar icons size",
+   "found": true,
+   "replayed": true,
+   "explore_s": 47.6,
+   "states": 9,
+   "actions": 18,
+   "left_alone": 81,
+   "path": [
+    "tools",
+    "settings",
+    "file types",
+    "view"
+   ],
+   "replay_steps": 7,
+   "replay_reason": "success evidence visible: toolbar icons size",
+   "replay_s": 28.7,
+   "metrics": {
+    "actions": 6,
+    "no_effect": 0,
+    "did_not_advance": 2,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: toolbar icons size",
+    "steps": 7,
+    "actions": 6,
+    "no_effect": 0,
+    "did_not_advance": 2,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: toolbar icons size",
+    "steps": 7,
+    "actions": 6,
+    "no_effect": 0,
+    "did_not_advance": 2,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "ristretto-quality",
+   "goal": "Limit rendering quality",
+   "found": true,
+   "replayed": true,
+   "explore_s": 72.7,
+   "states": 11,
+   "actions": 20,
+   "left_alone": 32,
+   "path": [
+    "view",
+    "back",
+    "edit",
+    "preferences"
+   ],
+   "replay_steps": 3,
+   "replay_reason": "success evidence visible: limit rendering quality",
+   "replay_s": 32.5,
+   "metrics": {
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [
+    "dconf/user",
+    "xfce4/xfconf/xfce-perchannel-xml/ristretto.xml"
+   ],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: limit rendering quality",
+    "steps": 4,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 1,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: limit rendering quality",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "speedcrunch-decimal",
+   "goal": "Scientific decimal",
+   "found": false,
+   "replayed": false,
+   "explore_s": 77.1,
+   "states": 18,
+   "actions": 28,
+   "left_alone": 94,
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "kcalc-group",
+   "goal": "Group digits",
+   "found": true,
+   "replayed": true,
+   "explore_s": 3.6,
+   "states": 3,
+   "actions": 2,
+   "left_alone": 28,
+   "path": [
+    "settings",
+    "configure kcalc"
+   ],
+   "replay_steps": 3,
+   "replay_reason": "success evidence visible: group digits",
+   "replay_s": 17.6,
+   "metrics": {
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: group digits",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: group digits",
+    "steps": 3,
+    "actions": 2,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "homebank-memos",
+   "goal": "Swap memos with payees",
+   "found": false,
+   "replayed": false,
+   "explore_s": 93.6,
+   "states": 20,
+   "actions": 29,
+   "left_alone": 67,
+   "out_of_scope_inputs": 0,
+   "set": "heldout2"
+  },
+  {
+   "case": "gucharmap-block",
+   "goal": "By Unicode Block",
+   "found": true,
+   "replayed": true,
+   "explore_s": 13.0,
+   "states": 3,
+   "actions": 5,
+   "left_alone": 11,
+   "path": [
+    "view"
+   ],
+   "replay_steps": 2,
+   "replay_reason": "success evidence visible: by unicode block",
+   "replay_s": 4.7,
+   "metrics": {
+    "actions": 1,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "changed_files": [],
+   "covered": {
+    "completed": true,
+    "reason": "success evidence visible: by unicode block",
+    "steps": 2,
+    "actions": 1,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "moved": {
+    "completed": true,
+    "reason": "success evidence visible: by unicode block",
+    "steps": 2,
+    "actions": 1,
+    "no_effect": 0,
+    "did_not_advance": 0,
+    "refused": 0,
+    "recoveries": 0,
+    "interventions": 0
+   },
+   "out_of_scope_inputs": 0,
+   "set": "heldout"
+  }
+ ],
+ "disturbed_replays": 40,
+ "recovered": 40,
+ "cases_with_changed_files": 5,
+ "actions": 205,
+ "no_effect": 3,
+ "did_not_advance": 9,
+ "interventions": 0
+}
